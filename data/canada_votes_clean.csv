@@ -1,0 +1,338 @@
+person_id,z1,z2,z3,name,first_name,last_name,party,province,constituency
+33,-2.8335349592698718,-0.4890837885818123,0.08125623514698355,Lawrence MacAulay,Lawrence,MacAulay,Liberal,Prince Edward Island,Cardigan
+376,0.1982015115795148,3.5922215677856757,-0.19538838809689033,Mario Beaulieu,Mario,Beaulieu,Bloc Québécois,Quebec,La Pointe-de-l'Île
+413,0.19820151157953336,3.592221567785676,-0.19538838809688874,Louis Plamondon,Louis,Plamondon,Bloc Québécois,Quebec,Bécancour—Nicolet—Saurel
+496,-0.07893923222882164,2.5712146604694697,-0.6865147751605488,Stéphane Bergeron,Stéphane,Bergeron,Bloc Québécois,Quebec,Montarville
+891,3.9386649391315496,-0.35282953685328855,0.3041222107311171,Dave MacKenzie,Dave,MacKenzie,Conservative,Ontario,Oxford
+957,-2.231724692998473,-0.19782898169502833,-0.026254978511430455,John McKay,John,McKay,Liberal,Ontario,Scarborough—Guildwood
+992,-2.5336868469308147,-0.4741444032858342,0.03606038436513823,Carolyn Bennett,Carolyn,Bennett,Liberal,Ontario,Toronto—St. Paul's
+1589,-1.1522989382582556,-1.5809540080296567,-1.8968309979415356,Hedy Fry,Hedy,Fry,Liberal,British Columbia,Vancouver Centre
+1787,-2.5410809841031288,-0.4702328772629126,0.09822360683936976,Judy A. Sgro,Judy A.,Sgro,Liberal,Ontario,Humber River—Black Creek
+1809,2.9322752551390634,-0.1441041108342918,-0.7742818419957415,Cheryl Gallant,Cheryl,Gallant,Conservative,Ontario,Renfrew—Nipissing—Pembroke
+1813,-2.6844885056565566,-0.3836940252765356,-0.11778163104845688,Dominic LeBlanc,Dominic,LeBlanc,Liberal,New Brunswick,Beauséjour
+1827,3.938664939131564,-0.3528295368532893,0.30412221073111817,Scott Reid,Scott,Reid,Conservative,Ontario,Lanark—Frontenac—Kingston
+2897,-0.3795821015569784,1.347671389654903,-0.1691656391263294,Elizabeth May,Elizabeth,May,Green Party,British Columbia,Saanich—Gulf Islands
+3306,3.938664939131563,-0.3528295368532898,0.30412221073111617,Dan Mazier,Dan,Mazier,Conservative,Manitoba,Dauphin—Swan River—Neepawa
+7251,3.8049908587591923,-0.49770643819925947,0.3401207385248238,Larry Maguire,Larry,Maguire,Conservative,Manitoba,Brandon—Souris
+9137,-2.2089768509189276,0.8988692083039368,0.9372862989913335,Brian Masse,Brian,Masse,NDP,Ontario,Windsor West
+9486,-2.833534959269875,-0.48908378858181034,0.08125623514698671,David McGuinty,David,McGuinty,Liberal,Ontario,Ottawa South
+10524,-2.8598801338990985,-0.22190986175392252,0.13094862124383178,Marc Garneau,Marc,Garneau,Liberal,Quebec,Notre-Dame-de-Grâce—Westmount
+13218,-2.851652708813877,-0.4565786922345639,0.15407357470964048,Yvonne Jones,Yvonne,Jones,Liberal,Newfoundland and Labrador,Labrador
+14171,0.04975074994126902,-1.053220022628538,-2.9096126874601067,Steven Guilbeault,Steven,Guilbeault,Liberal,Quebec,Laurier—Sainte-Marie
+16399,-2.3615477411462376,0.7780642310526621,1.0634444976648996,Peter Julian,Peter,Julian,NDP,British Columbia,New Westminster—Burnaby
+17210,3.93866493913156,-0.35282953685328877,0.30412221073111856,Rob Moore,Rob,Moore,Conservative,New Brunswick,Fundy Royal
+20878,3.9386649391315625,-0.3528295368532894,0.3041222107311166,Kerry-Lynne Findlay,Kerry-Lynne,Findlay,Conservative,British Columbia,South Surrey—White Rock
+25446,3.657892178397597,-0.6298195580735864,0.2757452755804932,Dean Allison,Dean,Allison,Conservative,Ontario,Niagara West
+25451,-2.8317293439637394,-0.4761038678934069,0.035849310820299414,Pablo Rodriguez,Pablo,Rodriguez,Liberal,Quebec,Honoré-Mercier
+25453,-2.833534959269876,-0.4890837885818109,0.08125623514698616,Francis Scarpaleggia,Francis,Scarpaleggia,Liberal,Quebec,Lac-Saint-Louis
+25454,3.530236567782909,-0.5692819685446285,0.00939906047312603,Andrew Scheer,Andrew,Scheer,Conservative,Saskatchewan,Regina—Qu'Appelle
+25470,-0.955064780773864,-0.8801713821308594,-1.0137777669634254,Charlie Angus,Charlie,Angus,NDP,Ontario,Timmins—James Bay
+25475,3.93866493913156,-0.3528295368532888,0.3041222107311183,James Bezan,James,Bezan,Conservative,Manitoba,Selkirk—Interlake—Eastman
+25486,3.9386649391315607,-0.3528295368532893,0.30412221073111706,Colin Carrie,Colin,Carrie,Conservative,Ontario,Oshawa
+25488,3.9386649391315616,-0.3528295368532894,0.3041222107311171,Michael Chong,Michael,Chong,Conservative,Ontario,Wellington—Halton Hills
+25508,-2.833534959269876,-0.48908378858181084,0.081256235146986,Mark Holland,Mark,Holland,Liberal,Ontario,Ajax
+25524,3.802415219632252,-0.25558688390910206,0.1267698954732208,Pierre Poilievre,Pierre,Poilievre,Conservative,Ontario,Carleton
+30330,3.93866493913156,-0.35282953685329027,0.30412221073111695,Tony Baldinelli,Tony,Baldinelli,Conservative,Ontario,Niagara Falls
+30552,-2.833534959269876,-0.48908378858181123,0.08125623514698598,Kevin Lamoureux,Kevin,Lamoureux,Liberal,Manitoba,Winnipeg North
+30645,3.9386649391315585,-0.3528295368532893,0.30412221073111706,Tim Uppal,Tim,Uppal,Conservative,Alberta,Edmonton Mill Woods
+31098,-2.833534959269876,-0.4890837885818108,0.08125623514698582,Sukh Dhaliwal,Sukh,Dhaliwal,Liberal,British Columbia,Surrey—Newton
+31119,-2.8335349592698775,-0.48908378858181106,0.08125623514698538,Terry Duguid,Terry,Duguid,Liberal,Manitoba,Winnipeg South
+31289,-0.4070671247051162,1.4267094009024264,-0.5740921676024386,Carol Hughes,Carol,Hughes,NDP,Ontario,Algoma—Manitoulin—Kapuskasing
+35315,0.19820151157952787,3.592221567785678,-0.19538838809688902,Claude DeBellefeuille,Claude,DeBellefeuille,Bloc Québécois,Quebec,Salaberry—Suroît
+35397,3.9386649391315585,-0.3528295368532894,0.3041222107311171,Jacques Gourde,Jacques,Gourde,Conservative,Quebec,Lévis—Lotbinière
+35600,3.9386649391315594,-0.3528295368532898,0.3041222107311174,Ben Lobb,Ben,Lobb,Conservative,Ontario,Huron—Bruce
+35857,3.2017982047670346,-0.3169587064514993,-0.40245812702533096,Mike Lake,Mike,Lake,Conservative,Alberta,Edmonton—Wetaskiwin
+35886,3.9386649391315594,-0.3528295368532894,0.3041222107311171,Chris Warkentin,Chris,Warkentin,Conservative,Alberta,Grande Prairie—Mackenzie
+35897,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Blaine Calkins,Blaine,Calkins,Conservative,Alberta,Red Deer—Lacombe
+35904,2.5123864949598653,-0.891567446623064,-1.4740499249463712,Ed Fast,Ed,Fast,Conservative,British Columbia,Abbotsford
+35909,3.9386649391315585,-0.35282953685328927,0.3041222107311171,Marc Dalton,Marc,Dalton,Conservative,British Columbia,Pitt Meadows—Maple Ridge
+35950,-2.833534959269875,-0.48908378858181156,0.08125623514698647,Joyce Murray,Joyce,Murray,Liberal,British Columbia,Vancouver Quadra
+36037,-1.6147211004526254,0.7389690144359303,0.9301738451502668,Niki Ashton,Niki,Ashton,NDP,Manitoba,Churchill—Keewatinook Aski
+49344,3.6663567719442147,0.07207682674363773,-0.3057090513107762,Chris d'Entremont,Chris,d'Entremont,Conservative,Nova Scotia,West Nova
+54157,-2.540290672532995,-0.23220734310555663,-0.09125791828557743,Sameer Zuberi,Sameer,Zuberi,Liberal,Quebec,Pierrefonds—Dollard
+58621,-2.6819270664358217,-0.3635537171915923,0.08051935101468446,Alexandra Mendès,Alexandra,Mendès,Liberal,Quebec,Brossard—Saint-Lambert
+58733,-0.7106061467556796,-1.4664974119598335,-2.2361561989549887,Justin Trudeau,Justin,Trudeau,Liberal,Quebec,Papineau
+58775,-2.2122207316444125,0.9064940011481585,0.989360898011247,Alexandre Boulerice,Alexandre,Boulerice,NDP,Quebec,Rosemont—La Petite-Patrie
+58841,3.102602896064321,-0.2324058681921075,-0.7256326649554942,Kyle Seeback,Kyle,Seeback,Conservative,Ontario,Dufferin—Caledon
+58858,-2.8335349592698758,-0.489083788581811,0.08125623514698568,Robert Oliphant,Robert,Oliphant,Liberal,Ontario,Don Valley West
+58877,-2.2263388660876204,-0.18974667953301258,-0.36796385647923585,Kirsty Duncan,Kirsty,Duncan,Liberal,Ontario,Etobicoke North
+59110,3.4983340721722764,-0.5149539455558492,0.006481850164146948,Candice Bergen,Candice,Bergen,Conservative,Manitoba,Portage—Lisgar
+59148,2.3540925158088943,-0.9901952990121509,-1.253465171661729,Randy Hoback,Randy,Hoback,Conservative,Saskatchewan,Prince Albert
+59156,3.9386649391315585,-0.3528295368532895,0.3041222107311171,Kelly Block,Kelly,Block,Conservative,Saskatchewan,Carlton Trail—Eagle Creek
+59226,3.7931590729925966,-0.2513231996229239,0.16736938279653313,Earl Dreeshen,Earl,Dreeshen,Conservative,Alberta,Red Deer—Mountain View
+59235,3.7924575557908025,-0.48005556180354525,0.39911203518856536,Blake Richards,Blake,Richards,Conservative,Alberta,Banff—Airdrie
+59293,-2.8598801338990967,-0.22190986175392224,0.13094862124383227,Ron McKinnon,Ron,McKinnon,Liberal,British Columbia,Coquitlam—Port Coquitlam
+59325,-2.2001932378758737,0.3915599614290669,0.8811222938581695,Don Davies,Don,Davies,NDP,British Columbia,Vancouver Kingsway
+63908,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Bernard Généreux,Bernard,Généreux,Conservative,Quebec,Montmagny—L'Islet—Kamouraska—Rivière-du-Loup
+71270,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Sean Casey,Sean,Casey,Liberal,Prince Edward Island,Charlottetown
+71323,3.9386649391315585,-0.3528295368532895,0.30412221073111717,John Williamson,John,Williamson,Conservative,New Brunswick,New Brunswick Southwest
+71337,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Angelo Iacono,Angelo,Iacono,Liberal,Quebec,Alfred-Pellan
+71454,3.807365988748302,-0.015067892407042078,-0.036329138470621324,Pierre Paul-Hus,Pierre,Paul-Hus,Conservative,Quebec,Charlesbourg—Haute-Saint-Charles
+71588,-2.492195750473414,0.5966099120225027,0.8097765702814168,Jagmeet Singh,Jagmeet,Singh,NDP,British Columbia,Burnaby South
+71599,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Bryan May,Bryan,May,Liberal,Ontario,Cambridge
+71692,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Peter Fonseca,Peter,Fonseca,Liberal,Ontario,Mississauga East—Cooksville
+71738,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Anita Vandenbeld,Anita,Vandenbeld,Liberal,Ontario,Ottawa West—Nepean
+71820,-2.6835835994724966,-0.3584212875303104,0.019471534807604697,Irek Kusmierczyk,Irek,Kusmierczyk,Liberal,Ontario,Windsor—Tecumseh
+71902,3.5262811019933995,-0.5598348328492685,0.057524839700641185,Michelle Rempel Garner,Michelle,Rempel Garner,Conservative,Alberta,Calgary Nose Hill
+71986,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Mark Strahl,Mark,Strahl,Conservative,British Columbia,Chilliwack—Hope
+71995,-2.2134340632688865,0.6804147345163813,1.1018288196416994,Randall Garrison,Randall,Garrison,NDP,British Columbia,Esquimalt—Saanich—Sooke
+72023,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Taleeb Noormohamed,Taleeb,Noormohamed,Liberal,British Columbia,Vancouver Granville
+72029,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Dan Albas,Dan,Albas,Conservative,British Columbia,Central Okanagan—Similkameen—Nicola
+72035,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Bob Zimmer,Bob,Zimmer,Conservative,British Columbia,Prince George—Peace River—Northern Rockies
+72773,3.092679396641472,-1.012784660524221,-0.6363258611714959,Erin O'Toole,Erin,O'Toole,Conservative,Ontario,Durham
+84660,-2.687327575929119,-0.3618577636315559,-0.013733589310462755,Emmanuel Dubourg,Emmanuel,Dubourg,Liberal,Quebec,Bourassa
+84665,-2.406063125795142,-0.08833865463978391,-0.2458748661019793,Chrystia Freeland,Chrystia,Freeland,Liberal,Ontario,University—Rosedale
+84672,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Ted Falk,Ted,Falk,Conservative,Manitoba,Provencher
+84882,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Corey Tochor,Corey,Tochor,Conservative,Saskatchewan,Saskatoon—University
+86261,3.8049908587591914,-0.4977064381992585,0.340120738524825,John Barlow,John,Barlow,Conservative,Alberta,Foothills
+87121,-2.066426894671852,0.5680121510540945,1.27462919706215,Leah Gazan,Leah,Gazan,NDP,Manitoba,Winnipeg Centre
+88283,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Ken McDonald,Ken,McDonald,Liberal,Newfoundland and Labrador,Avalon
+88292,-2.3919008420406516,-0.11139661529166889,-0.2705664264371173,Gudie Hutchings,Gudie,Hutchings,Liberal,Newfoundland and Labrador,Long Range Mountains
+88299,-0.7042426398691294,-1.4729184596588156,-2.267324573171105,Seamus O'Regan,Seamus,O'Regan,Liberal,Newfoundland and Labrador,St. John's South—Mount Pearl
+88308,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Robert Morrissey,Robert,Morrissey,Liberal,Prince Edward Island,Egmont
+88316,-2.3919008420406516,-0.11139661529166889,-0.2705664264371173,Sean Fraser,Sean,Fraser,Liberal,Nova Scotia,Central Nova
+88323,-2.527066303943738,-0.240347965495983,-0.16342621775215807,Darren Fisher,Darren,Fisher,Liberal,Nova Scotia,Dartmouth—Cole Harbour
+88325,-2.707309243671789,-0.101104884502648,0.004790422570266862,Andy Fillmore,Andy,Fillmore,Liberal,Nova Scotia,Halifax
+88333,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Darrell Samson,Darrell,Samson,Liberal,Nova Scotia,Sackville—Preston—Chezzetcook
+88350,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Serge Cormier,Serge,Cormier,Liberal,New Brunswick,Acadie—Bathurst
+88364,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Ginette Petitpas Taylor,Ginette,Petitpas Taylor,Liberal,New Brunswick,Moncton—Riverview—Dieppe
+88368,-2.8598801338990967,-0.22190986175392224,0.13094862124383227,Wayne Long,Wayne,Long,Liberal,New Brunswick,Saint John—Rothesay
+88369,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Richard Bragdon,Richard,Bragdon,Conservative,New Brunswick,Tobique—Mactaquac
+88384,-0.11099582121960401,-0.9695260982563196,-2.704969045462928,Mélanie Joly,Mélanie,Joly,Liberal,Quebec,Ahuntsic-Cartierville
+88394,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Stéphane Lauzon,Stéphane,Lauzon,Liberal,Quebec,Argenteuil—La Petite-Nation
+88418,0.19820151157952767,3.592221567785678,-0.19538838809688908,Yves Perron,Yves,Perron,Bloc Québécois,Quebec,Berthier—Maskinongé
+88422,0.20038395873111228,3.5858062706493086,-0.2797070717909802,Xavier Barsalou-Duval,Xavier,Barsalou-Duval,Bloc Québécois,Quebec,Pierre-Boucher—Les Patriotes—Verchères
+88442,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Brenda Shanahan,Brenda,Shanahan,Liberal,Quebec,Châteauguay—Lacolle
+88449,-2.686512068696278,-0.359281075467584,-0.010535698810302526,Marie-Claude Bibeau,Marie-Claude,Bibeau,Liberal,Quebec,Compton—Stanstead
+88453,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Anju Dhillon,Anju,Dhillon,Liberal,Quebec,Dorval—Lachine—LaSalle
+88460,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Diane Lebouthillier,Diane,Lebouthillier,Liberal,Quebec,Gaspésie—Les Îles-de-la-Madeleine
+88468,-2.3832962137291633,-0.38746353734733846,-0.3735560237766766,Steven MacKinnon,Steven,MacKinnon,Liberal,Quebec,Gatineau
+88478,-2.6819222578495765,-0.3633786004694572,-0.004565575560732476,Greg Fergus,Greg,Fergus,Liberal,Quebec,Hull—Aylmer
+88485,0.19820151157952767,3.592221567785678,-0.19538838809688908,Gabriel Ste-Marie,Gabriel,Ste-Marie,Bloc Québécois,Quebec,Joliette
+88501,-2.532704305749541,-0.27450851012741806,-0.3119042519572702,David Lametti,David,Lametti,Liberal,Quebec,LaSalle—Émard—Verdun
+88515,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Fayçal El-Khoury,Fayçal,El-Khoury,Liberal,Quebec,Laval—Les Îles
+88521,-2.7028869499426986,-0.3076294695516519,0.3349241625304684,Sherry Romanado,Sherry,Romanado,Liberal,Quebec,Longueuil—Charles-LeMoyne
+88530,0.22111092243127972,3.1254191944248797,-0.40582912808245697,Denis Trudel,Denis,Trudel,Bloc Québécois,Quebec,Longueuil—Saint-Hubert
+88532,-2.569405685395119,-0.195863067739943,0.09439532452227796,Joël Lightbound,Joël,Lightbound,Liberal,Quebec,Louis-Hébert
+88535,3.79845975384274,-0.24613974821374063,0.17489567470073725,Gérard Deltell,Gérard,Deltell,Conservative,Quebec,Louis-Saint-Laurent
+88538,-0.3445359888676872,2.4552300060171666,-1.0683709891968236,Marilène Gill,Marilène,Gill,Bloc Québécois,Quebec,Manicouagan
+88541,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Luc Berthold,Luc,Berthold,Conservative,Quebec,Mégantic—L'Érable
+88552,0.19820151157952767,3.592221567785678,-0.19538838809688908,Luc Thériault,Luc,Thériault,Bloc Québécois,Quebec,Montcalm
+88558,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Anthony Housefather,Anthony,Housefather,Liberal,Quebec,Mount Royal
+88567,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Rachel Bendayan,Rachel,Bendayan,Liberal,Quebec,Outremont
+88595,1.4724322448599263,1.1958921965160725,-1.7403270517187108,Monique Pauzé,Monique,Pauzé,Bloc Québécois,Quebec,Repentigny
+88600,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Alain Rayes,Alain,Rayes,Conservative,Quebec,Richmond—Arthabaska
+88605,0.19820151157952767,3.592221567785678,-0.19538838809688908,Rhéal Fortin,Rhéal,Fortin,Bloc Québécois,Quebec,Rivière-du-Nord
+88617,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Yves Robillard,Yves,Robillard,Liberal,Quebec,Marc-Aurèle-Fortin
+88633,-2.687313563106594,-0.36201005621978344,0.0005340156717109356,François-Philippe Champagne,François-Philippe,Champagne,Liberal,Quebec,Saint-Maurice—Champlain
+88649,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Peter Schiefke,Peter,Schiefke,Liberal,Quebec,Vaudreuil—Soulanges
+88660,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Marc Miller,Marc,Miller,Liberal,Quebec,Ville-Marie—Le Sud-Ouest—Île-des-Soeurs
+88674,3.9386649391315585,-0.3528295368532895,0.30412221073111717,John Brassard,John,Brassard,Conservative,Ontario,Barrie—Innisfil
+88687,-2.4323424329672934,0.216783142936513,0.36494912747913194,Nathaniel Erskine-Smith,Nathaniel,Erskine-Smith,Liberal,Ontario,Beaches—East York
+88698,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Ruby Sahota,Ruby,Sahota,Liberal,Ontario,Brampton North
+88703,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Sonia Sidhu,Sonia,Sidhu,Liberal,Ontario,Brampton South
+88705,-2.6873023802664084,-0.5973066096249402,0.17894582631464484,Kamal Khera,Kamal,Khera,Liberal,Ontario,Brampton West
+88715,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Karina Gould,Karina,Gould,Liberal,Ontario,Burlington
+88721,-2.55341147857296,0.0268259613319059,-0.11373383165531112,Julie Dzerowicz,Julie,Dzerowicz,Liberal,Ontario,Davenport
+88738,-2.6819222578495765,-0.3633786004694572,-0.004565575560732476,Marco Mendicino,Marco,Mendicino,Liberal,Ontario,Eglinton—Lawrence
+88742,3.808353898336555,-0.5411977845152242,-0.011352196986974103,Karen Vecchio,Karen,Vecchio,Conservative,Ontario,Elgin—Middlesex—London
+88748,-2.8335349592698758,-0.489083788581811,0.08125623514698571,James Maloney,James,Maloney,Liberal,Ontario,Etobicoke—Lakeshore
+88756,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Francis Drouin,Francis,Drouin,Liberal,Ontario,Glengarry—Prescott—Russell
+88761,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Lloyd Longfield,Lloyd,Longfield,Liberal,Ontario,Guelph
+88770,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Jamie Schmale,Jamie,Schmale,Conservative,Ontario,Haliburton—Kawartha Lakes—Brock
+88784,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Filomena Tassi,Filomena,Tassi,Liberal,Ontario,Hamilton West—Ancaster—Dundas
+88802,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Mark Gerretsen,Mark,Gerretsen,Liberal,Ontario,Kingston and the Islands
+88810,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Tim Louis,Tim,Louis,Liberal,Ontario,Kitchener—Conestoga
+88827,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Peter Fragiskatos,Peter,Fragiskatos,Liberal,Ontario,London North Centre
+88849,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Iqra Khalid,Iqra,Khalid,Liberal,Ontario,Mississauga—Erin Mills
+88852,0.4934119152634132,-1.102140648696218,-2.7915229236220385,Sven Spengemann,Sven,Spengemann,Liberal,Ontario,Mississauga—Lakeshore
+88860,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Chandra Arya,Chandra,Arya,Liberal,Ontario,Nepean
+88867,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Vance Badawey,Vance,Badawey,Liberal,Ontario,Niagara Centre
+88874,-0.8536507318895081,-1.3599634324388947,-2.205672801351698,Marc Serré,Marc,Serré,Liberal,Ontario,Nickel Belt
+88884,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Pam Damoff,Pam,Damoff,Liberal,Ontario,Oakville North—Burlington
+88910,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Arif Virani,Arif,Virani,Liberal,Ontario,Parkdale—High Park
+88917,3.9386649391315585,-0.3528295368532895,0.30412221073111717,John Nater,John,Nater,Conservative,Ontario,Perth—Wellington
+88925,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Jennifer O'Connell,Jennifer,O'Connell,Liberal,Ontario,Pickering—Uxbridge
+88929,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Majid Jowhari,Majid,Jowhari,Liberal,Ontario,Richmond Hill
+88934,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Chris Bittle,Chris,Bittle,Liberal,Ontario,St. Catharines
+88938,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Marilyn Gladu,Marilyn,Gladu,Conservative,Ontario,Sarnia—Lambton
+88944,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Terry Sheehan,Terry,Sheehan,Liberal,Ontario,Sault Ste. Marie
+88950,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Salma Zahid,Salma,Zahid,Liberal,Ontario,Scarborough Centre
+88953,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Shaun Chen,Shaun,Chen,Liberal,Ontario,Scarborough North
+88958,3.7908671228881627,-0.47783280563607083,0.2243704452116716,Leslyn Lewis,Leslyn,Lewis,Conservative,Ontario,Haldimand—Norfolk
+88961,-2.687313563106594,-0.36201005621978344,0.0005340156717109356,Bill Blair,Bill,Blair,Liberal,Ontario,Scarborough Southwest
+88984,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Patty Hajdu,Patty,Hajdu,Liberal,Ontario,Thunder Bay—Superior North
+88994,-2.8598801338990967,-0.22190986175392224,0.13094862124383227,Julie Dabrusin,Julie,Dabrusin,Liberal,Ontario,Toronto—Danforth
+88999,-2.8317293439637443,-0.4761038678934019,0.03584931082030706,Francesco Sorbara,Francesco,Sorbara,Liberal,Ontario,Vaughan—Woodbridge
+89000,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Bardish Chagger,Bardish,Chagger,Liberal,Ontario,Waterloo
+89010,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Ali Ehsassi,Ali,Ehsassi,Liberal,Ontario,Willowdale
+89020,-2.681739398121706,-0.35651242149761175,0.030401178071769168,Ahmed Hussen,Ahmed,Hussen,Liberal,Ontario,York South—Weston
+89032,-2.215340357805478,0.905290256002917,0.9684546732074512,Daniel Blaikie,Daniel,Blaikie,NDP,Manitoba,Elmwood—Transcona
+89045,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Dan Vandal,Dan,Vandal,Liberal,Manitoba,Saint Boniface—Saint Vital
+89059,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Jim Carr,Jim,Carr,Liberal,Manitoba,Winnipeg South Centre
+89080,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Michael Kram,Michael,Kram,Conservative,Saskatchewan,Regina—Wascana
+89084,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Kevin Waugh,Kevin,Waugh,Conservative,Saskatchewan,Saskatoon—Grasswood
+89095,3.5038064078042463,-0.3266043029066822,-0.38008872094056645,Robert Kitchen,Robert,Kitchen,Conservative,Saskatchewan,Souris—Moose Mountain
+89098,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Cathay Wagantall,Cathay,Wagantall,Conservative,Saskatchewan,Yorkton—Melville
+89109,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Martin Shields,Martin,Shields,Conservative,Alberta,Bow River
+89116,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Len Webber,Len,Webber,Conservative,Alberta,Calgary Confederation
+89130,3.6736919083759334,-0.1599447937530113,-0.0003306106769135404,Pat Kelly,Pat,Kelly,Conservative,Alberta,Calgary Rocky Ridge
+89136,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Tom Kmiec,Tom,Kmiec,Conservative,Alberta,Calgary Shepard
+89139,3.793230568777266,-0.2578375568987392,0.15060907862792508,Ron Liepert,Ron,Liepert,Conservative,Alberta,Calgary Signal Hill
+89147,-1.0105293484596698,-1.4291932507578065,-1.7966394677544937,Randy Boissonnault,Randy,Boissonnault,Liberal,Alberta,Edmonton Centre
+89156,3.940847386283147,-0.359244833989657,0.21980352703702605,Ziad Aboultaif,Ziad,Aboultaif,Conservative,Alberta,Edmonton Manning
+89167,2.6676693539330523,-0.7511807582128839,-1.6234578391128207,Matt Jeneroux,Matt,Jeneroux,Conservative,Alberta,Edmonton Riverbend
+89179,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Kelly McCauley,Kelly,McCauley,Conservative,Alberta,Edmonton West
+89198,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Shannon Stubbs,Shannon,Stubbs,Conservative,Alberta,Lakeland
+89200,3.792305635881893,-0.23322904471134184,0.14556204212621188,Rachael Thomas,Rachael,Thomas,Conservative,Alberta,Lethbridge
+89211,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Arnold Viersen,Arnold,Viersen,Conservative,Alberta,Peace River—Westlock
+89219,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Michael Cooper,Michael,Cooper,Conservative,Alberta,St. Albert—Edmonton
+89226,3.805547198683906,-0.5260702873813815,0.16701832127796218,Garnett Genuis,Garnett,Genuis,Conservative,Alberta,Sherwood Park—Fort Saskatchewan
+89236,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Terry Beech,Terry,Beech,Liberal,British Columbia,Burnaby North—Seymour
+89249,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Todd Doherty,Todd,Doherty,Conservative,British Columbia,Cariboo—Prince George
+89258,-2.8335349592698758,-0.489083788581811,0.08125623514698571,John Aldag,John,Aldag,Liberal,British Columbia,Cloverdale—Langley City
+89263,-2.361547741146236,0.7780642310526621,1.0634444976648998,Gord Johns,Gord,Johns,NDP,British Columbia,Courtenay—Alberni
+89269,-2.361547741146236,0.7780642310526621,1.0634444976648998,Alistair MacGregor,Alistair,MacGregor,NDP,British Columbia,Cowichan—Malahat—Langford
+89272,-2.248837578415229,-0.4211758716610597,0.09981067987646879,Carla Qualtrough,Carla,Qualtrough,Liberal,British Columbia,Delta
+89274,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Ken Hardie,Ken,Hardie,Liberal,British Columbia,Fleetwood—Port Kells
+89289,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Brad Vis,Brad,Vis,Conservative,British Columbia,Mission—Matsqui—Fraser Canyon
+89294,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Mel Arnold,Mel,Arnold,Conservative,British Columbia,North Okanagan—Shuswap
+89300,-2.681739398121706,-0.35651242149761175,0.030401178071769168,Jonathan Wilkinson,Jonathan,Wilkinson,Liberal,British Columbia,North Vancouver
+89327,-0.18722668249716842,-0.5626657394139196,-2.071474071965255,Richard Cannings,Richard,Cannings,NDP,British Columbia,South Okanagan—West Kootenay
+89339,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Randeep Sarai,Randeep,Sarai,Liberal,British Columbia,Surrey Centre
+89346,-2.361547741146236,0.7780642310526621,1.0634444976648998,Jenny Kwan,Jenny,Kwan,NDP,British Columbia,Vancouver East
+89354,-2.188390324874613,0.8593234737614848,0.6646040809133202,Rachel Blaney,Rachel,Blaney,NDP,British Columbia,North Island—Powell River
+89374,-2.8598801338990967,-0.22190986175392224,0.13094862124383227,Michael McLeod,Michael,McLeod,Liberal,Northwest Territories,Northwest Territories
+89383,-2.8295794934803684,-0.49853092427717266,0.03313045591946894,René Arseneault,René,Arseneault,Liberal,New Brunswick,Madawaska—Restigouche
+89407,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Joël Godin,Joël,Godin,Conservative,Quebec,Portneuf—Jacques-Cartier
+89408,-2.3919008420406516,-0.11139661529166889,-0.2705664264371173,Jean-Yves Duclos,Jean-Yves,Duclos,Liberal,Quebec,Québec
+89449,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Gary Anandasangaree,Gary,Anandasangaree,Liberal,Ontario,Scarborough—Rouge Park
+89497,-2.2634490440490116,-0.19402826861932684,-0.1618659760414117,Harjit S. Sajjan,Harjit S.,Sajjan,Liberal,British Columbia,Vancouver South
+89535,-2.3919008420406516,-0.11139661529166889,-0.2705664264371173,Omar Alghabra,Omar,Alghabra,Liberal,Ontario,Mississauga Centre
+92209,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Marie-France Lalonde,Marie-France,Lalonde,Liberal,Ontario,Orléans
+93023,-2.3508994550794102,0.5075428364620505,1.0075005111409214,Matthew Green,Matthew,Green,NDP,Ontario,Hamilton Centre
+94305,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Glen Motz,Glen,Motz,Conservative,Alberta,Medicine Hat—Cardston—Warner
+96081,-0.42347296835905385,-1.4281278580226024,-2.259335580576086,Anita Anand,Anita,Anand,Liberal,Ontario,Oakville
+96350,-2.5402906725329952,-0.23220734310555655,-0.09125791828557747,Emmanuella Lambropoulos,Emmanuella,Lambropoulos,Liberal,Quebec,Saint-Laurent
+96352,-1.5053545461376336,-0.06267917495033265,-0.5275157324797567,Mary Ng,Mary,Ng,Liberal,Ontario,Markham—Thornhill
+96356,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Mona Fortier,Mona,Fortier,Liberal,Ontario,Ottawa—Vanier
+96361,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Bob Benzen,Bob,Benzen,Conservative,Alberta,Calgary Heritage
+96367,3.659484992620229,-0.39620010096889274,0.20336791059024079,Stephanie Kusie,Stephanie,Kusie,Conservative,Alberta,Calgary Midnapore
+98079,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Dane Lloyd,Dane,Lloyd,Conservative,Alberta,Sturgeon River—Parkland
+98744,-2.684488505656556,-0.3836940252765365,-0.11778163104845774,Churence Rogers,Churence,Rogers,Liberal,Newfoundland and Labrador,Bonavista—Burin—Trinity
+98747,-2.0753158192225123,-0.8181979000607755,-0.6327808986695851,Jean Yip,Jean,Yip,Liberal,Ontario,Scarborough—Agincourt
+98749,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Rosemarie Falk,Rosemarie,Falk,Conservative,Saskatchewan,Battlefords—Lloydminster
+100521,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Richard Martel,Richard,Martel,Conservative,Quebec,Chicoutimi—Le Fjord
+102275,3.944802852072656,-0.36869196968501866,0.17167774780950923,Michael Barrett,Michael,Barrett,Conservative,Ontario,Leeds—Grenville—Thousand Islands and Rideau Lakes
+102653,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Scot Davidson,Scot,Davidson,Conservative,Ontario,York—Simcoe
+104531,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Mike Kelloway,Mike,Kelloway,Liberal,Nova Scotia,Cape Breton—Canso
+104555,-2.833197990737703,-0.49599771721358643,0.019449754812377346,Kody Blois,Kody,Blois,Liberal,Nova Scotia,Kings—Hants
+104571,-2.687327575929119,-0.3618577636315559,-0.013733589310462755,Jaime Battiste,Jaime,Battiste,Liberal,Nova Scotia,Sydney—Victoria
+104586,-2.5780744944577445,0.062051605328666395,0.19563076998038084,Jenica Atwin,Jenica,Atwin,Liberal,New Brunswick,Fredericton
+104622,0.19820151157952767,3.592221567785678,-0.19538838809688908,Sylvie Bérubé,Sylvie,Bérubé,Bloc Québécois,Quebec,Abitibi—Baie-James—Nunavik—Eeyou
+104630,0.19820151157952767,3.592221567785678,-0.19538838809688908,Sébastien Lemire,Sébastien,Lemire,Bloc Québécois,Quebec,Abitibi—Témiscamingue
+104648,0.19820151157952767,3.592221567785678,-0.19538838809688908,Kristina Michaud,Kristina,Michaud,Bloc Québécois,Quebec,Avignon—La Mitis—Matane—Matapédia
+104653,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Richard Lehoux,Richard,Lehoux,Conservative,Quebec,Beauce
+104656,0.19820151157952767,3.592221567785678,-0.19538838809688908,Julie Vignola,Julie,Vignola,Bloc Québécois,Quebec,Beauport—Limoilou
+104669,1.5748100002571557,2.354100478634277,-1.7946872272102445,Yves-François Blanchet,Yves-François,Blanchet,Bloc Québécois,Quebec,Beloeil—Chambly
+104678,0.19820151157952767,3.592221567785678,-0.19538838809688908,Louise Chabot,Louise,Chabot,Bloc Québécois,Quebec,Thérèse-De Blainville
+104705,0.20000712688565858,3.605201488474087,-0.24079531242356772,Maxime Blanchette-Joncas,Maxime,Blanchette-Joncas,Bloc Québécois,Quebec,Rimouski-Neigette—Témiscouata—Les Basques
+104715,1.0330306170195498,1.1127210190951327,-2.910629064732932,Caroline Desbiens,Caroline,Desbiens,Bloc Québécois,Quebec,Beauport—Côte-de-Beaupré—Île d'Orléans—Charlevoix
+104741,0.19820151157952767,3.592221567785678,-0.19538838809688908,Martin Champoux,Martin,Champoux,Bloc Québécois,Quebec,Drummond
+104756,-2.7117664560217474,-0.31955935829020327,0.169332943220632,Soraya Martinez Ferrada,Soraya,Martinez Ferrada,Liberal,Quebec,Hochelaga
+104773,0.19820151157952767,3.592221567785678,-0.19538838809688908,Mario Simard,Mario,Simard,Bloc Québécois,Quebec,Jonquière
+104783,0.19820151157952767,3.592221567785678,-0.19538838809688908,Alain Therrien,Alain,Therrien,Bloc Québécois,Quebec,La Prairie
+104786,0.19820151157952767,3.592221567785678,-0.19538838809688908,Alexis Brunelle-Duceppe,Alexis,Brunelle-Duceppe,Bloc Québécois,Quebec,Lac-Saint-Jean
+104806,0.19820151157952767,3.592221567785678,-0.19538838809688908,Marie-Hélène Gaudreau,Marie-Hélène,Gaudreau,Bloc Québécois,Quebec,Laurentides—Labelle
+104922,0.19820151157952767,3.592221567785678,-0.19538838809688908,Luc Desilets,Luc,Desilets,Bloc Québécois,Quebec,Rivière-des-Mille-Îles
+104944,0.19820151157952767,3.592221567785678,-0.19538838809688908,Simon-Pierre Savard-Tremblay,Simon-Pierre,Savard-Tremblay,Bloc Québécois,Quebec,Saint-Hyacinthe—Bagot
+104947,0.19155041145729704,3.1369907035220415,0.01885638760505203,Christine Normandin,Christine,Normandin,Bloc Québécois,Quebec,Saint-Jean
+104957,-2.5235061537143264,0.0029892044045840313,-0.2549072347532421,Patricia Lattanzio,Patricia,Lattanzio,Liberal,Quebec,Saint-Léonard—Saint-Michel
+104973,0.19820151157952767,3.592221567785678,-0.19538838809688908,Andréanne Larouche,Andréanne,Larouche,Bloc Québécois,Quebec,Shefford
+104977,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Élisabeth Brière,Élisabeth,Brière,Liberal,Quebec,Sherbrooke
+105009,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Annie Koutrakis,Annie,Koutrakis,Liberal,Quebec,Vimy
+105024,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Leah Taylor Roy,Leah,Taylor Roy,Liberal,Ontario,Aurora—Oak Ridges—Richmond Hill
+105031,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Doug Shipley,Doug,Shipley,Conservative,Ontario,Barrie—Springwater—Oro-Medonte
+105045,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Maninder Sidhu,Maninder,Sidhu,Liberal,Ontario,Brampton East
+105070,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Alex Ruff,Alex,Ruff,Conservative,Ontario,Bruce—Grey—Owen Sound
+105082,3.8049908587591914,-0.4977064381992585,0.340120738524825,Dave Epp,Dave,Epp,Conservative,Ontario,Chatham-Kent—Leamington
+105091,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Han Dong,Han,Dong,Liberal,Ontario,Don Valley North
+105120,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Chris Lewis,Chris,Lewis,Conservative,Ontario,Essex
+105121,-2.687327575929119,-0.3618577636315559,-0.013733589310462755,Yvan Baker,Yvan,Baker,Liberal,Ontario,Etobicoke Centre
+105186,3.8089463245487014,-0.5071535738946202,0.29199495929730784,Eric Melillo,Eric,Melillo,Conservative,Ontario,Kenora
+105191,3.792305635881893,-0.23322904471134184,0.14556204212621188,Anna Roberts,Anna,Roberts,Conservative,Ontario,King—Vaughan
+105210,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Lianne Rood,Lianne,Rood,Conservative,Ontario,Lambton—Kent—Middlesex
+105221,-2.361547741146236,0.7780642310526621,1.0634444976648998,Lindsay Mathyssen,Lindsay,Mathyssen,NDP,Ontario,London—Fanshawe
+105229,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Helena Jaczek,Helena,Jaczek,Liberal,Ontario,Markham—Stouffville
+105242,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Adam van Koeverden,Adam,van Koeverden,Liberal,Ontario,Milton
+105270,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Tony Van Bynen,Tony,Van Bynen,Liberal,Ontario,Newmarket—Aurora
+105291,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Philip Lawrence,Philip,Lawrence,Conservative,Ontario,Northumberland—Peterborough South
+105340,3.9426139919551795,-0.3587372628459951,0.2371579646182389,Scott Aitchison,Scott,Aitchison,Conservative,Ontario,Parry Sound—Muskoka
+105410,2.657820865314158,-0.9865594265776141,-1.3205367928431797,Terry Dowdall,Terry,Dowdall,Conservative,Ontario,Simcoe—Grey
+105422,3.807365988748302,-0.015067892407042078,-0.036329138470621324,Eric Duncan,Eric,Duncan,Conservative,Ontario,Stormont—Dundas—South Glengarry
+105437,-2.6779716006463152,-0.37300085288695395,0.032393571787167556,Marcus Powlowski,Marcus,Powlowski,Liberal,Ontario,Thunder Bay—Rainy River
+105480,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Ryan Turnbull,Ryan,Turnbull,Liberal,Ontario,Whitby
+105511,3.940847386283147,-0.359244833989657,0.21980352703702605,Marty Morantz,Marty,Morantz,Conservative,Manitoba,Charleswood—St. James—Assiniboia—Headingley
+105521,3.807365988748302,-0.015067892407042078,-0.036329138470621324,Raquel Dancho,Raquel,Dancho,Conservative,Manitoba,Kildonan—St. Paul
+105559,2.3668806288209017,-0.7900611093926978,-1.6108027528809563,Jeremy Patzer,Jeremy,Patzer,Conservative,Saskatchewan,Cypress Hills—Grasslands
+105562,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Gary Vidal,Gary,Vidal,Conservative,Saskatchewan,Desnethé—Missinippi—Churchill River
+105581,3.8049908587591914,-0.4977064381992585,0.340120738524825,Warren Steinley,Warren,Steinley,Conservative,Saskatchewan,Regina—Lewvan
+105598,3.940847386283147,-0.359244833989657,0.21980352703702605,Brad Redekopp,Brad,Redekopp,Conservative,Saskatchewan,Saskatoon West
+105614,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Damien Kurek,Damien,Kurek,Conservative,Alberta,Battle River—Crowfoot
+105623,3.7954732751758926,-0.2592695205662421,0.11906098158505334,Greg McLean,Greg,McLean,Conservative,Alberta,Calgary Centre
+105630,3.7931590729925966,-0.2513231996229239,0.16736938279653313,Jasraj Singh Hallan,Jasraj Singh,Hallan,Conservative,Alberta,Calgary Forest Lawn
+105689,-2.361547741146236,0.7780642310526621,1.0634444976648998,Heather McPherson,Heather,McPherson,NDP,Alberta,Edmonton Strathcona
+105751,3.8049908587591914,-0.4977064381992585,0.340120738524825,Gerald Soroka,Gerald,Soroka,Conservative,Alberta,Yellowhead
+105802,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Tracy Gray,Tracy,Gray,Conservative,British Columbia,Kelowna—Lake Country
+105807,2.952717361919149,-0.7294430379205037,-1.1764095643794015,Rob Morrison,Rob,Morrison,Conservative,British Columbia,Kootenay—Columbia
+105811,3.8049908587591914,-0.4977064381992585,0.340120738524825,Tako Van Popta,Tako,Van Popta,Conservative,British Columbia,Langley—Aldergrove
+105837,-2.361547741146236,0.7780642310526621,1.0634444976648998,Bonita Zarrillo,Bonita,Zarrillo,NDP,British Columbia,Port Moody—Coquitlam
+105854,-2.2115963813488553,0.908726732104162,1.0016597973255181,Taylor Bachrach,Taylor,Bachrach,NDP,British Columbia,Skeena—Bulkley Valley
+105908,-2.361547741146236,0.7780642310526621,1.0634444976648998,Laurel Collins,Laurel,Collins,NDP,British Columbia,Victoria
+105918,-2.831352512118291,-0.495499085718178,-0.0030624485471053495,Patrick Weiler,Patrick,Weiler,Liberal,British Columbia,West Vancouver—Sunshine Coast—Sea to Sky Country
+107097,-2.535469921595144,-0.4560707840665915,0.05785585678440424,Marci Ien,Marci,Ien,Liberal,Ontario,Toronto Centre
+107099,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Ya'ara Saks,Ya'ara,Saks,Liberal,Ontario,York Centre
+109867,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Clifford Small,Clifford,Small,Conservative,Newfoundland and Labrador,Coast of Bays—Central—Notre Dame
+109877,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Joanne Thompson,Joanne,Thompson,Liberal,Newfoundland and Labrador,St. John's East
+109891,-2.8598801338990967,-0.22190986175392224,0.13094862124383227,Heath MacDonald,Heath,MacDonald,Liberal,Prince Edward Island,Malpeque
+109905,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Stephen Ellis,Stephen,Ellis,Conservative,Nova Scotia,Cumberland—Colchester
+109915,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Lena Metlege Diab,Lena Metlege,Diab,Liberal,Nova Scotia,Halifax West
+109922,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Rick Perkins,Rick,Perkins,Conservative,Nova Scotia,South Shore—St. Margarets
+109951,3.8049908587591914,-0.4977064381992585,0.340120738524825,Jake Stewart,Jake,Stewart,Conservative,New Brunswick,Miramichi—Grand Lake
+110009,3.942620404921069,-0.3622766725486509,0.2559964315036004,Dominique Vien,Dominique,Vien,Conservative,Quebec,Bellechasse—Les Etchemins—Lévis
+110044,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Pascale St-Onge,Pascale,St-Onge,Liberal,Quebec,Brome—Missisquoi
+110189,1.5709683768490206,2.55049185437521,-1.6184718320747071,Jean-Denis Garon,Jean-Denis,Garon,Bloc Québécois,Quebec,Mirabel
+110225,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Sophie Chatel,Sophie,Chatel,Liberal,Quebec,Pontiac
+110300,1.211883951349509,0.2761015170179883,-2.8988967163540322,Nathalie Sinclair-Desgagné,Nathalie,Sinclair-Desgagné,Bloc Québécois,Quebec,Terrebonne
+110306,1.5709683768490206,2.55049185437521,-1.6184718320747071,René Villemure,René,Villemure,Bloc Québécois,Quebec,Trois-Rivières
+110330,3.805547198683906,-0.5260702873813815,0.16701832127796218,Ryan Williams,Ryan,Williams,Conservative,Ontario,Bay of Quinte
+110339,-2.684488505656556,-0.3836940252765365,-0.11778163104845774,Shafqat Ali,Shafqat,Ali,Liberal,Ontario,Brampton Centre
+110354,3.658631555509526,-0.378105946057311,0.18156056991991976,Larry Brock,Larry,Brock,Conservative,Ontario,Brantford—Brant
+110373,-2.8598801338990967,-0.22190986175392224,0.13094862124383227,Michael Coteau,Michael,Coteau,Liberal,Ontario,Don Valley East
+110415,3.8049908587591914,-0.4977064381992585,0.340120738524825,Dan Muys,Dan,Muys,Conservative,Ontario,Flamborough—Glanbrook
+110438,-2.684488505656556,-0.3836940252765365,-0.11778163104845774,Chad Collins,Chad,Collins,Liberal,Ontario,Hamilton East—Stoney Creek
+110446,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Lisa Hepfner,Lisa,Hepfner,Liberal,Ontario,Hamilton Mountain
+110454,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Shelby Kramp-Neuman,Shelby,Kramp-Neuman,Conservative,Ontario,Hastings—Lennox and Addington
+110459,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Jenna Sudds,Jenna,Sudds,Liberal,Ontario,Kanata—Carleton
+110476,-1.275363784606045,0.6273288755854529,0.5876497909235965,Mike Morrice,Mike,Morrice,Green Party,Ontario,Kitchener Centre
+110487,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Valerie Bradford,Valerie,Bradford,Liberal,Ontario,Kitchener South—Hespeler
+110502,-2.680964069042568,-0.36827881133053686,-0.044901963526579845,Arielle Kayabaga,Arielle,Kayabaga,Liberal,Ontario,London West
+110513,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Paul Chiang,Paul,Chiang,Liberal,Ontario,Markham—Unionville
+110534,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Iqwinder Gaheer,Iqwinder,Gaheer,Liberal,Ontario,Mississauga—Malton
+110538,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Rechie Valdez,Rechie,Valdez,Liberal,Ontario,Mississauga—Streetsville
+110572,-2.6835835994724966,-0.3584212875303104,0.019471534807604697,Yasir Naqvi,Yasir,Naqvi,Liberal,Ontario,Ottawa Centre
+110604,3.940847386283147,-0.359244833989657,0.21980352703702605,Michelle Ferreri,Michelle,Ferreri,Conservative,Ontario,Peterborough—Kawartha
+110649,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Adam Chambers,Adam,Chambers,Conservative,Ontario,Simcoe North
+110654,2.885910852783973,0.4337419855814093,-0.06074917073153498,Kevin Vuong,Kevin,Vuong,Independent,Ontario,Spadina—Fort York
+110663,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Viviane Lapointe,Viviane,Lapointe,Liberal,Ontario,Sudbury
+110665,3.9386649391315585,-0.3528295368532895,0.30412221073111717,Melissa Lantsman,Melissa,Lantsman,Conservative,Ontario,Thornhill
+110800,3.511220849861641,-0.30795679960769295,-0.10695714234154717,Fraser Tolmie,Fraser,Tolmie,Conservative,Saskatchewan,Moose Jaw—Lake Centre—Lanigan
+110882,-2.8295794934803684,-0.49853092427717266,0.03313045591946894,George Chahal,George,Chahal,Liberal,Alberta,Calgary Skyview
+110889,-2.359827594678185,0.7913456999423812,0.9740034703986845,Blake Desjarlais,Blake,Desjarlais,NDP,Alberta,Edmonton Griesbach
+110918,3.8049908587591914,-0.4977064381992585,0.340120738524825,Laila Goodridge,Laila,Goodridge,Conservative,Alberta,Fort McMurray—Cold Lake
+111007,3.791566258769966,-0.4849426567276183,0.23974674778678473,Frank Caputo,Frank,Caputo,Conservative,British Columbia,Kamloops—Thompson—Cariboo
+111023,-2.361547741146236,0.7780642310526621,1.0634444976648998,Lisa Marie Barron,Lisa Marie,Barron,NDP,British Columbia,Nanaimo—Ladysmith
+111048,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Wilson Miao,Wilson,Miao,Liberal,British Columbia,Richmond Centre
+111067,-2.8335349592698758,-0.489083788581811,0.08125623514698571,Parm Bains,Parm,Bains,Liberal,British Columbia,Steveston—Richmond East
+111109,-2.8598801338990967,-0.22190986175392224,0.13094862124383227,Brendan Hanley,Brendan,Hanley,Liberal,Yukon,Yukon
+111116,-2.066426894671852,0.5680121510540945,1.27462919706215,Lori Idlout,Lori,Idlout,NDP,Nunavut,Nunavut

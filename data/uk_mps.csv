@@ -1,0 +1,638 @@
+person_id,name,party
+39,John Whittingdale,Conservative
+40,Bernard Jenkin,Conservative
+54,Julian Lewis,Conservative
+55,Desmond Swayne,Conservative
+242,Christopher Chope,Conservative
+249,Geoffrey Clifton-Brown,Conservative
+345,Edward Leigh,Conservative
+1444,Mark Francois,Conservative
+1466,Andrew Murrison,Conservative
+1482,Graham Stuart,Conservative
+1560,Jeremy Wright,Conservative
+3912,Richard Fuller,Conservative
+3948,Rebecca Harris,Conservative
+3969,Damian Hinds,Conservative
+3997,Alec Shelbrooke,Conservative
+4005,Bob Blackman,Conservative
+4020,George Freeman,Conservative
+4032,Stuart Andrew,Conservative
+4051,John Glen,Conservative
+4066,Priti Patel,Conservative
+4074,Mark Garnier,Conservative
+4107,Harriett Baldwin,Conservative
+4118,Julian Smith,Conservative
+4358,Wendy Morton,Conservative
+4384,Mike Wood,Conservative
+4399,Victoria Atkins,Conservative
+4407,Nigel Huddleston,Conservative
+4439,Alberto Costa,Conservative
+4441,Oliver Dowden,Conservative
+4474,Kevin Hollinrake,Conservative
+4494,Simon Hoare,Conservative
+4495,Kit Malthouse,Conservative
+4503,Chris Philp,Conservative
+4513,Mims Davies,Conservative
+4519,James Cartlidge,Conservative
+4527,Helen Whately,Conservative
+4601,Andrew Bowie,Conservative
+4608,John Lamont,Conservative
+4613,Alex Burghart,Conservative
+4647,Julia Lopez,Conservative
+4679,Neil O'Brien,Conservative
+4739,Jerome Mayhew,Conservative
+4759,Joy Morrissey,Conservative
+4778,Greg Smith,Conservative
+4780,Laura Trott,Conservative
+4781,Luke Evans,Conservative
+4785,Ben Spencer,Conservative
+4787,James Wild,Conservative
+4798,Gareth Bacon,Conservative
+4803,Paul Holmes,Conservative
+4804,Gagan Mohindra,Conservative
+4806,Claire Coutinho,Conservative
+4813,Richard Holden,Conservative
+4850,Gareth Davies,Conservative
+4853,Neil Hudson,Conservative
+4860,Kieran Mullan,Conservative
+4872,David Simmonds,Conservative
+4874,Andrew Griffith,Conservative
+4932,Louie French,Conservative
+5050,Lewis Cocking,Conservative
+5062,Nick Timothy,Conservative
+5072,Andrew Snowden,Conservative
+5089,Ben Obese-Jecty,Conservative
+5158,Rupert Lowe,Restore Britain
+5186,Bradley Thomas,Conservative
+5197,Neil Shastri-Hurst,Conservative
+5203,Alison Griffiths,Conservative
+5209,Peter Fortune,Conservative
+5241,Aphra Brandreth,Conservative
+5255,Joe Robertson,Conservative
+5297,Rebecca Paul,Conservative
+5303,Patrick Spencer,Conservative
+5311,Harriet Cross,Conservative
+5330,Peter Bedford,Conservative
+5340,Jack Rankin,Conservative
+5358,John Cooper,Conservative
+5450,Douglas Lumsden,Conservative
+146,Barry Gardiner,Labour
+163,Stephen Timms,Labour
+177,Gareth Thomas,Labour
+178,John McDonnell,Labour
+227,Andrew George,Liberal Democrat
+410,Jon Trickett,Labour
+413,Hilary Benn,Labour
+483,Maria Eagle,Labour
+1171,Liam Byrne,Labour
+1383,Mark Tami,Labour
+1491,Kerry McCarthy,Labour
+1516,Andy Slaughter,Labour
+1521,Sharon Hodgson,Labour
+1524,Meg Hillier,Labour
+1548,Jessica Morden,Labour
+3909,Pamela Nash,Labour
+3924,Yasmin Qureshi,Labour
+3928,Nick Smith,Labour
+3966,Ian Murray,Labour
+3973,Grahame Morris,Labour
+4026,Liz Kendall,Labour
+4029,Lilian Greenwood,Labour
+4040,Chris Evans,Labour
+4083,Alison McGovern,Labour
+4088,Stella Creasy,Labour
+4089,Tessa Munt,Liberal Democrat
+4124,Chi Onwurah,Labour
+4126,Mary Glindon,Labour
+4131,Jim Shannon,Democratic Unionist Party
+4138,Rushanara Ali,Labour
+4139,Ian Lavery,Labour
+4253,Seema Malhotra,Labour
+4264,Stephen Doughty,Labour
+4316,Mike Kane,Labour
+4356,Angela Rayner,Labour
+4368,Neil Coyle,Labour
+4370,Jess Phillips,Labour
+4394,Imran Hussain,Labour
+4396,Rebecca Long Bailey,Labour
+4409,Naz Shah,Labour
+4418,Justin Madders,Labour
+4425,Jo Stevens,Labour
+4444,Karin Smyth,Labour
+4456,Jeff Smith,Labour
+4457,Marie Rimmer,Labour
+4464,Melanie Onn,Labour
+4471,Rachael Maskell,Labour
+4479,Nick Thomas-Symonds,Labour
+4480,Carolyn Harris,Labour
+4491,Vicky Foxcroft,Labour
+4493,Richard Burgon,Labour
+4501,Gerald Jones,Labour
+4505,Peter Kyle,Labour
+4510,Helen Hayes,Labour
+4511,Rupa Huq,Labour
+4520,Matthew Pennycook,Labour
+4523,Catherine West,Labour
+4571,Gill Furniss,Labour
+4595,Gareth Snell,Labour
+4598,Mohammad Yasin,Labour
+4602,Wera Hobhouse,Liberal Democrat
+4607,Stephanie Peacock,Labour
+4610,Bambos Charalambous,Labour
+4612,Jamie Stone,Liberal Democrat
+4618,Liz Twist,Labour
+4621,Darren Jones,Labour
+4623,Tonia Antoniazzi,Labour
+4632,Anna McMorrin,Labour
+4634,Christine Jardine,Liberal Democrat
+4641,Alex Norris,Labour
+4645,Emma Hardy,Labour
+4654,Matt Rodda,Labour
+4657,Anneliese Dodds,Labour
+4658,Alex Sobel,Labour
+4673,Jo Platt,Labour
+4682,Luke Pollard,Labour
+4716,Ruth Jones,Labour
+4747,Tahir Ali,Labour
+4753,Mary Kelly Foy,Labour
+4769,Daisy Cooper,Liberal Democrat
+4783,Kate Osborne,Labour
+4786,Zarah Sultana,Your Party
+4788,Fleur Anderson,Labour
+4790,Apsana Begum,Labour
+4799,Charlotte Nichols,Labour
+4811,Navendu Mishra,Labour
+4820,Abena Oppong-Asare,Labour
+4828,Paula Barker,Labour
+4864,Olivia Blake,Labour
+4869,Nadia Whittome,Labour
+4870,Florence Eshalomi,Labour
+4871,Christian Wakeford,Labour
+4873,Rachel Hopkins,Labour
+4934,Helen Morgan,Liberal Democrat
+4942,Richard Foord,Liberal Democrat
+4976,Samantha Dixon,Labour
+4979,Andrew Western,Labour
+4981,Ashley Dalton,Labour
+4998,Michael Shanks,Labour
+5011,Gen Kitchen,Labour
+5025,Chris Webb,Labour
+5028,Lewis Atkinson,Labour
+5032,Tom Gordon,Liberal Democrat
+5034,Josh Newbury,Labour
+5035,Will Stone,Labour
+5037,Lola McEvoy,Labour
+5038,Anneliese Midgley,Labour
+5039,Kanishka Narayan,Labour
+5040,Liz Jarvis,Liberal Democrat
+5042,Pam Cox,Labour
+5043,Lillian Jones,Labour
+5046,Andrew Ranger,Labour
+5047,James Naish,Labour
+5051,Kevin Bonavia,Labour
+5052,Patrick Hurley,Labour
+5055,Max Wilkinson,Liberal Democrat
+5056,Jen Craft,Labour
+5057,Douglas McAllister,Labour
+5058,Juliet Campbell,Labour
+5059,Gurinder Singh Josan,Labour
+5061,Andrew Lewin,Labour
+5063,Johanna Baxter,Labour
+5066,Steve Darling,Liberal Democrat
+5067,Tony Vaughan,Labour
+5069,Torsten Bell,Labour
+5071,Paul Waugh,Labour
+5074,Paul Foster,Labour
+5075,Deirdre Costigan,Labour
+5076,Blair McDougall,Labour
+5077,Jacob Collier,Labour
+5079,Joani Reid,Labour
+5080,Alan Strickland,Labour
+5082,Jake Richards,Labour
+5083,Bobby Dean,Liberal Democrat
+5087,Tom Collins,Labour
+5090,Tom Morrison,Liberal Democrat
+5092,David Baines,Labour
+5094,Julie Minns,Labour
+5095,Kirith Entwistle,Labour
+5102,Carla Denyer,Green Party
+5103,Luke Taylor,Liberal Democrat
+5104,Gill German,Labour
+5106,David Burton-Sampson,Labour
+5107,Linsey Farnsworth,Labour
+5108,Sam Rushworth,Labour
+5109,Chris Bloore,Labour
+5111,Martin Wrigley,Liberal Democrat
+5112,Luke Akehurst,Labour
+5113,Claire Hughes,Labour
+5118,Chris Curtis,Labour
+5119,Natasha Irons,Labour
+5124,Markus Campbell-Savours,Labour
+5126,Dave Robertson,Labour
+5127,John Slinger,Labour
+5129,Martin McCluskey,Labour
+5130,Matt Turmaine,Labour
+5132,Liam Conlon,Labour
+5134,Andy MacNae,Labour
+5135,Oliver Ryan,Labour
+5136,Imogen Walker,Labour
+5137,Maureen Burke,Labour
+5139,Emily Darlington,Labour
+5143,Catherine Atkinson,Labour
+5144,Richard Quigley,Labour
+5146,Michael Payne,Labour
+5148,Hamish Falconer,Labour
+5149,Amanda Hack,Labour
+5151,David Williams,Labour
+5152,Sureena Brackenridge,Labour
+5155,Chris Kane,Labour
+5156,Jess Asato,Labour
+5157,Susan Murray,Liberal Democrat
+5159,Connor Rand,Labour
+5160,Jenny Riddell-Carpenter,Labour
+5162,Matthew Patrick,Labour
+5164,Steff Aquarone,Liberal Democrat
+5165,Peter Swallow,Labour
+5166,Mark Sewards,Labour
+5167,Gregor Poynton,Labour
+5170,John Grady,Labour
+5171,Julia Buckley,Labour
+5175,Alex Barros-Curtis,Labour
+5176,Baggy Shanker,Labour
+5179,Kirsteen Sullivan,Labour
+5180,Nesil Caliskan,Labour
+5181,Becky Gittins,Labour
+5182,Charlotte Cane,Liberal Democrat
+5183,Frank McNally,Labour
+5184,Daniel Francis,Labour
+5187,Josh Dean,Labour
+5189,Gordon McKee,Labour
+5190,Patricia Ferguson,Labour
+5192,Helena Dollimore,Labour
+5193,Callum Anderson,Labour
+5194,Steve Yemm,Labour
+5195,Andrew Cooper,Labour
+5199,Luke Charters,Labour
+5200,Kenneth Stevenson,Labour
+5202,Jessica Toale,Labour
+5206,Elaine Stewart,Labour
+5207,Clive Jones,Liberal Democrat
+5208,Perran Moon,Labour
+5211,James Asser,Labour
+5212,Scott Arthur,Labour
+5213,Zubir Ahmed,Labour
+5214,Brian Mathew,Liberal Democrat
+5215,Naushabah Khan,Labour
+5216,Caroline Voaden,Liberal Democrat
+5218,David Smith,Labour
+5220,Tristan Osborne,Labour
+5222,Tom Rutland,Labour
+5223,Jim Dickson,Labour
+5224,Kate Dearden,Labour
+5229,Joe Powell,Labour
+5230,Warinder Juss,Labour
+5232,Lorraine Beavers,Labour
+5233,Lee Pitcher,Labour
+5234,Laurence Turner,Labour
+5236,Jade Botterill,Labour
+5237,Chris Vince,Labour
+5242,Michael Wheeler,Labour
+5244,Chris Hinchliff,Labour
+5246,Torcuil Crichton,Labour
+5247,Sojan Joseph,Labour
+5248,Luke Murphy,Labour
+5249,Ellie Chowns,Green Party
+5250,Gideon Amos,Liberal Democrat
+5251,Martin Rhodes,Labour
+5253,Richard Baker,Labour
+5254,Alison Hume,Labour
+5256,Jonathan Davies,Labour
+5257,Rachel Blake,Labour
+5259,Jeevun Sandher,Labour
+5263,Alex Brewer,Liberal Democrat
+5264,Jonathan Hinder,Labour
+5265,James MacCleary,Liberal Democrat
+5266,Mike Tapp,Labour
+5268,Iqbal Mohamed,Independent
+5269,Lauren Sullivan,Labour
+5270,Darren Paffey,Labour
+5272,Margaret Mullane,Labour
+5273,Connor Naismith,Labour
+5274,Sonia Kumar,Labour
+5275,Graeme Downie,Labour
+5279,Jayne Kirkham,Labour
+5281,Anna Dixon,Labour
+5282,Dan Tomlinson,Labour
+5283,Alison Bennett,Liberal Democrat
+5287,Tim Roca,Labour
+5289,Harpreet Uppal,Labour
+5291,Catherine Fookes,Labour
+5293,Cat Eccles,Labour
+5295,Josh Fenton-Glynn,Labour
+5298,Lauren Edwards,Labour
+5299,Monica Harding,Liberal Democrat
+5300,Kevin McKenna,Labour
+5302,Noah Law,Labour
+5306,Claire Hazelgrove,Labour
+5307,Beccy Cooper,Labour
+5309,Katrina Murray,Labour
+5310,Lee Dillon,Liberal Democrat
+5312,Sadik Al-Hassan,Labour
+5314,Siân Berry,Green Party
+5315,Lee Barron,Labour
+5317,Paul Davies,Labour
+5318,Olly Glover,Liberal Democrat
+5322,Will Forster,Liberal Democrat
+5324,Sarah Russell,Labour
+5325,Charlie Maynard,Liberal Democrat
+5326,Edward Morello,Liberal Democrat
+5327,Vikki Slade,Liberal Democrat
+5328,Sean Woodcock,Labour
+5329,John Milne,Liberal Democrat
+5333,Lucy Rigby,Labour
+5334,Allison Gardner,Labour
+5335,Jess Brown-Fuller,Liberal Democrat
+5336,Helen Maguire,Liberal Democrat
+5337,Olivia Bailey,Labour
+5339,Danny Beales,Labour
+5341,Laura Kyrke-Smith,Labour
+5342,John Whitby,Labour
+5343,Joshua Reynolds,Liberal Democrat
+5344,Ben Coleman,Labour
+5348,David Taylor,Labour
+5349,Alex McIntyre,Labour
+5353,Anna Gelderd,Labour
+5354,Cameron Thomas,Independent
+5359,Neil Duncan-Jordan,Labour
+5360,David Pinto-Duschinsky,Labour
+5447,Hannah Spencer,Green Party
+165,Clive Efford,Labour
+185,Jeremy Corbyn,Your Party
+188,Ed Davey,Liberal Democrat
+193,Siobhain McDonagh,Labour
+394,Clive Betts,Labour
+400,John Healey,Labour
+420,Yvette Cooper,Labour
+449,Graham Stringer,Labour
+491,Angela Eagle,Labour
+529,Alan Campbell,Labour
+632,Douglas Alexander,Labour
+1427,Andy Burnham,Labour
+1489,Dawn Butler,Labour
+1510,Ed Miliband,Labour
+1533,Diana Johnson,Labour
+1536,Emily Thornberry,Labour
+1579,Mary Creagh,Labour
+1587,Pat McFadden,Labour
+3914,Shabana Mahmood,Labour
+4038,Heidi Alexander,Labour
+4046,Bridget Phillipson,Labour
+4056,Nicholas Dakin,Labour
+4077,Emma Reynolds,Labour
+4082,Lisa Nandy,Labour
+4125,Catherine McKinnell,Labour
+4212,Debbie Abrahams,Labour
+4263,Lucy Powell,Labour
+4267,Sarah Champion,Labour
+4359,Stephen Kinnock,Labour
+4382,Daniel Zeichner,Labour
+4389,Ruth Cadbury,Labour
+4436,Cat Smith,Labour
+4473,Louise Haigh,Labour
+4504,Wes Streeting,Labour
+4515,Kate Osamor,Labour
+4521,Liz Saville Roberts,Plaid Cymru
+4603,Preet Kaur Gill,Labour
+4620,Ellie Reeves,Labour
+4651,Dan Carden,Labour
+4653,Stephen Morgan,Labour
+4656,Layla Moran,Liberal Democrat
+4671,Afzal Khan,Labour
+4676,Marsha De Cordova,Labour
+4698,Janet Daby,Labour
+4764,Bell Ribeiro-Addy,Labour
+4765,Wendy Chamberlain,Liberal Democrat
+4797,James Murray,Labour
+4822,Feryal Clark,Labour
+4824,Kim Johnson,Labour
+4831,Ian Byrne,Labour
+4846,Colum Eastwood,Social Democratic & Labour Party
+4849,Alex Davies-Jones,Labour
+4918,Sarah Green,Liberal Democrat
+4923,Kim Leadbeater,Labour
+4938,Paulette Hamilton,Labour
+4943,Simon Lightwood,Labour
+4993,Keir Mather,Labour
+5000,Alistair Strathern,Labour
+5001,Sarah Edwards,Labour
+5010,Damien Egan,Labour
+5029,Emma Foody,Labour
+5030,Simon Opher,Labour
+5031,Mark Ferguson,Labour
+5033,Josh MacAlister,Labour
+5041,Shaun Davies,Labour
+5044,Adam Thompson,Labour
+5048,Antonia Bance,Labour
+5064,Steve Race,Labour
+5065,Rachel Taylor,Labour
+5070,Lisa Smart,Liberal Democrat
+5073,Marie Goldman,Liberal Democrat
+5081,Joe Morris,Labour
+5084,Elsie Blundell,Labour
+5085,Llinos Medi,Plaid Cymru
+5086,Josh Babarinde,Liberal Democrat
+5088,Sarah Coombes,Labour
+5093,Alison Taylor,Labour
+5096,Ian Sollom,Liberal Democrat
+5099,Miatta Fahnbulleh,Labour
+5105,Jo White,Labour
+5110,Euan Stainbank,Labour
+5114,Kirsty McNeill,Labour
+5115,Jon Pearce,Labour
+5117,Sarah Smith,Labour
+5122,Manuela Perteghella,Liberal Democrat
+5123,Polly Billington,Labour
+5131,Jack Abbott,Labour
+5140,Claire Young,Liberal Democrat
+5141,Alex Mayer,Labour
+5147,Luke Myer,Labour
+5150,Samantha Niblett,Labour
+5154,Sarah Hall,Labour
+5177,Ann Davies,Plaid Cymru
+5178,Sally Jameson,Labour
+5188,Tracy Gilbert,Labour
+5191,Adam Dance,Liberal Democrat
+5196,Brian Leishman,Labour
+5210,Tom Hayes,Labour
+5221,Steve Witherden,Labour
+5226,Michelle Welsh,Labour
+5227,Jas Athwal,Labour
+5235,Al Carns,Labour
+5238,Alex Ballinger,Labour
+5239,Sarah Gibson,Liberal Democrat
+5240,Melanie Ward,Labour
+5243,Andrew Pakes,Labour
+5252,Rachel Gilmour,Liberal Democrat
+5258,Louise Sandher-Jones,Labour
+5260,Katie White,Labour
+5267,Yuan Yang,Labour
+5276,Chris Ward,Labour
+5290,Leigh Ingham,Labour
+5304,Danny Chambers,Liberal Democrat
+5305,Georgia Gould,Labour
+5308,Sam Carling,Labour
+5313,Zöe Franklin,Liberal Democrat
+5316,Mike Reader,Labour
+5320,Adrian Ramsay,Green Party
+5331,Rosie Wrighting,Labour
+5345,Peter Lamb,Labour
+5346,Calum Miller,Liberal Democrat
+5352,Roz Savage,Liberal Democrat
+5357,Ayoub Khan,Independent
+152,Iain Duncan Smith,Conservative
+350,John Hayes,Conservative
+1409,Gregory Campbell,Democratic Unionist Party
+3935,Mel Stride,Conservative
+4008,Caroline Dinenage,Conservative
+4084,Esther McVey,Conservative
+4095,Steve Barclay,Conservative
+4108,Gavin Williamson,Conservative
+4360,Gavin Robinson,Democratic Unionist Party
+4366,James Cleverly,Conservative
+4462,Tom Tugendhat,Conservative
+4475,Suella Braverman,Reform UK
+4484,Alan Mak,Conservative
+4592,Caroline Johnson,Conservative
+4597,Kemi Badenoch,Conservative
+4743,Lee Anderson,Reform UK
+4805,Alicia Kearns,Conservative
+4818,Saqib Bhatti,Conservative
+4857,Carla Lockhart,Democratic Unionist Party
+4858,Danny Kruger,Reform UK
+5068,Shivani Raja,Conservative
+5100,Blake Stephenson,Conservative
+5101,Ashley Fox,Conservative
+5161,Richard Tice,Reform UK
+5262,Alex Easton,Independent
+5301,Rebecca Smith,Conservative
+5319,Robin Swann,Ulster Unionist Party
+5347,David Reed,Conservative
+5351,Gregory Stafford,Conservative
+5356,Jim Allister,Traditional Unionist Voice
+5403,Sarah Pochin,Reform UK
+1508,Geoffrey Cox,Conservative
+1512,David Mundell,Conservative
+1576,Mark Pritchard,Conservative
+1593,Sammy Wilson,Democratic Unionist Party
+4018,Helen Grant,Conservative
+4591,Sarah Olney,Liberal Democrat
+4616,Rosie Duffield,Independent
+4776,Munira Wilson,Liberal Democrat
+4844,Matt Vickers,Conservative
+5078,Pippa Heylings,Liberal Democrat
+5120,Shockat Adam,Independent
+5198,Chris Coghlan,Liberal Democrat
+5201,Victoria Collins,Liberal Democrat
+5284,David Chadwick,Liberal Democrat
+5286,Anna Sabine,Liberal Democrat
+5296,Freddie van Mierlo,Liberal Democrat
+5362,Angus MacDonald,Liberal Democrat
+1446,Chris Bryant,Labour
+3952,Toby Perkins,Labour
+4061,Bill Esterson,Labour
+4268,Steve Reed,Labour
+4500,Clive Lewis,Labour
+4518,Tulip Siddiq,Labour
+4569,Jim McMahon,Labour
+4637,James Frith,Labour
+4777,Sarah Owen,Labour
+5036,Jodie Gosling,Labour
+5053,Natalie Fleet,Labour
+5054,Calvin Bailey,Labour
+5128,Phil Brickell,Labour
+5133,Alice Macdonald,Labour
+5142,Abtisam Mohamed,Labour
+5168,Adam Jogee,Labour
+5172,Dan Aldridge,Labour
+5228,Maya Ellis,Labour
+5271,Satvir Kaur,Labour
+5294,Amanda Martin,Labour
+5231,Adnan Hussain,Independent
+4031,Rachel Reeves,Labour
+5116,Chris McDonald,Labour
+4573,Rosena Allin-Khan,Labour
+1572,Jeremy Hunt,Conservative
+1591,Tim Farron,Liberal Democrat
+3957,Martin Vickers,Conservative
+4630,Ben Lake,Plaid Cymru
+4995,Sarah Dyke,Liberal Democrat
+5091,Nigel Farage,Reform UK
+5169,Charlie Dewhirst,Conservative
+5288,Al Pinkerton,Liberal Democrat
+5355,Sarah Bool,Conservative
+4119,Jonathan Reynolds,Labour
+4269,Andy McDonald,Labour
+4572,Chris Elmore,Labour
+4631,Sarah Jones,Labour
+5045,Jonathan Brash,Labour
+5121,Henry Tufnell,Labour
+5173,Alex Baker,Labour
+5185,Alan Gemmell,Labour
+5205,Ben Goldsborough,Labour
+5217,Lloyd Hatton,Labour
+5225,Lizzi Collinge,Labour
+5245,Chris Murray,Labour
+4742,Stuart Anderson,Conservative
+5163,Peter Prinsley,Labour
+5278,Uma Kumaran,Labour
+5332,Lincoln Jopp,Conservative
+415,Fabian Hamilton,Labour
+429,Derek Twigg,Labour
+1440,Pete Wishart,Scottish National Party
+1442,Alistair Carmichael,Liberal Democrat
+1541,Nia Griffith,Labour
+4076,Valerie Vaz,Labour
+4277,Emma Lewell,Labour
+4357,Kirsty Blackman,Scottish National Party
+4371,Brendan O'Hara,Scottish National Party
+4397,Peter Dowd,Labour
+4403,Chris Law,Scottish National Party
+4617,Matt Western,Labour
+4638,Tanmanjeet Singh Dhesi,Labour
+4736,Dave Doogan,Scottish National Party
+4827,Claire Hanna,Social Democratic & Labour Party
+5049,Michelle Scrogham,Labour
+5098,Marie Tidball,Labour
+5138,Ian Roome,Liberal Democrat
+5145,Irene Campbell,Labour
+5174,Fred Thomas,Labour
+5204,Sarah Sackman,Labour
+5219,Mike Martin,Liberal Democrat
+5277,Graham Leadbitter,Scottish National Party
+5280,Seamus Logan,Scottish National Party
+5321,Paul Kohler,Liberal Democrat
+5323,Matt Bishop,Labour
+5338,Terry Jermy,Labour
+5350,Ben Maguire,Liberal Democrat
+5449,Lara Bird,Scottish National Party
+87,Roger Gale,Conservative
+1447,Andrew Rosindell,Reform UK
+3991,Jesse Norman,Conservative
+4110,Karen Bradley,Conservative
+4362,Edward Argar,Conservative
+4861,Robbie Moore,Conservative
+5285,Katie Lam,Conservative
+5361,James McMurdock,Independent
+5125,Sorcha Eastwood,Alliance
+206,David Lammy,Labour
+4449,Anna Turley,Labour
+4779,Taiwo Owatemi,Labour
+5097,Bayo Alaba,Labour
+373,David Davis,Conservative
+1211,Andrew Mitchell,Conservative
+4320,Robert Jenrick,Reform UK
+4483,Rishi Sunak,Conservative
+473,Mark Hendrick,Labour
+4243,Dan Jarvis,Labour
+4514,Keir Starmer,Labour
+172,Diane Abbott,Independent
