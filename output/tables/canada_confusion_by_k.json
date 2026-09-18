@@ -1,0 +1,203 @@
+{
+  "k_1": {
+    "report": {
+      "Bloc Qu\u00e9b\u00e9cois": {
+        "precision": 0.8421052631578947,
+        "recall": 1.0,
+        "f1-score": 0.9142857142857143,
+        "support": 32.0
+      },
+      "Conservative": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 119.0
+      },
+      "Liberal": {
+        "precision": 0.8700564971751412,
+        "recall": 0.9746835443037974,
+        "f1-score": 0.9194029850746268,
+        "support": 158.0
+      },
+      "NDP": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 25.0
+      },
+      "accuracy": 0.9131736526946108,
+      "macro avg": {
+        "precision": 0.6780404400832589,
+        "recall": 0.7436708860759493,
+        "f1-score": 0.7084221748400852,
+        "support": 334.0
+      },
+      "weighted avg": {
+        "precision": 0.8485517813614518,
+        "recall": 0.9131736526946108,
+        "f1-score": 0.8788108218530957,
+        "support": 334.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        154,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        119,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        32,
+        0
+      ],
+      [
+        23,
+        0,
+        2,
+        0
+      ]
+    ]
+  },
+  "k_2": {
+    "report": {
+      "Bloc Qu\u00e9b\u00e9cois": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 32.0
+      },
+      "Conservative": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 119.0
+      },
+      "Liberal": {
+        "precision": 0.9875,
+        "recall": 1.0,
+        "f1-score": 0.9937106918238994,
+        "support": 158.0
+      },
+      "NDP": {
+        "precision": 1.0,
+        "recall": 0.92,
+        "f1-score": 0.9583333333333334,
+        "support": 25.0
+      },
+      "accuracy": 0.9940119760479041,
+      "macro avg": {
+        "precision": 0.996875,
+        "recall": 0.98,
+        "f1-score": 0.9880110062893083,
+        "support": 334.0
+      },
+      "weighted avg": {
+        "precision": 0.9940868263473053,
+        "recall": 0.9940119760479041,
+        "f1-score": 0.9939060558129024,
+        "support": 334.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        158,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        119,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        32,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        23
+      ]
+    ]
+  },
+  "k_3": {
+    "report": {
+      "Bloc Qu\u00e9b\u00e9cois": {
+        "precision": 0.9696969696969697,
+        "recall": 1.0,
+        "f1-score": 0.9846153846153847,
+        "support": 32.0
+      },
+      "Conservative": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 119.0
+      },
+      "Liberal": {
+        "precision": 0.9875,
+        "recall": 1.0,
+        "f1-score": 0.9937106918238994,
+        "support": 158.0
+      },
+      "NDP": {
+        "precision": 1.0,
+        "recall": 0.88,
+        "f1-score": 0.9361702127659575,
+        "support": 25.0
+      },
+      "accuracy": 0.9910179640718563,
+      "macro avg": {
+        "precision": 0.9892992424242424,
+        "recall": 0.97,
+        "f1-score": 0.9786240723013104,
+        "support": 334.0
+      },
+      "weighted avg": {
+        "precision": 0.9911835420068953,
+        "recall": 0.9910179640718563,
+        "f1-score": 0.9907731644760998,
+        "support": 334.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        158,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        119,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        32,
+        0
+      ],
+      [
+        2,
+        0,
+        1,
+        22
+      ]
+    ]
+  }
+}
