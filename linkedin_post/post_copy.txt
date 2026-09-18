@@ -1,0 +1,13 @@
+Ran PCA on roll call voting records across eleven national parliaments to test if political ideology compresses into fewer mathematical dimensions under two-party rules.
+
+Here is the quick breakdown.
+
+United States House of Representatives collapses into one single dimension. The first principal component alone separates Democrats and Republicans with 96.6% cross-validated accuracy. Adding a second dimension pushes it to 99.5%. It is essentially a straight line.
+
+France Assemblée Nationale splits across ten parliamentary groups. A single dimension drops accuracy to 67.2%. You need multiple orthogonal planes to separate Macron's centrist coalition from the traditional right and left blocs.
+
+Brazil Câmara dos Deputados is an open cloud. Over twenty parties share the chamber. A single dimension gets 36.6% accuracy. The vast coalition of Centrão parties bridges between Bolsonaro and Lula, requiring more than ten dimensions to resolve.
+
+Recorded a side-by-side rotation of all three 3D manifolds in the video attached.
+
+I put together the complete interactive showcase site with 3D interactive plots for all eleven countries, cross-national comparative curves, scree analysis, and the mathematical framework here: https://aniketjain.dev/voting-pca
