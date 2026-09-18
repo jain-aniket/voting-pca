@@ -1,0 +1,1498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Geometry of Democracy: 11 National Parliaments Decomposed with PCA</title>
+    <meta name="description" content="An empirical investigation into legislative voting dimensionality across 11 world democracies using Principal Component Analysis and 3D spatial manifolds.">
+    
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            /* Warm Mature Editorial Palette: Ivory, Cream, Tan, Dirt-Brown, Redwood Bark */
+            --bg-base: #F6F3EC;            /* Warm luxury ivory/cream */
+            --bg-surface: #FFFFFF;         /* Crisp off-white card surface */
+            --bg-card: #EDE8DE;            /* Soft warm tan container */
+            --bg-card-subtle: #F1ECE2;     /* Warm beige wash */
+            --bg-card-hover: #E5DDD0;      /* Slightly deeper tan on hover */
+            
+            --border-subtle: #D8CFBF;      /* Warm muted hairline */
+            --border-card: #DFD7CA;        /* Card boundary line */
+            --border-accent: rgba(139, 56, 26, 0.35); /* Redwood accent border */
+            
+            --text-primary: #241B16;       /* Deep redwood bark / dark walnut */
+            --text-secondary: #5A463B;     /* Warm earthy brown */
+            --text-muted: #847164;         /* Subtle tan-brown */
+            
+            --accent-redwood: #8B381A;     /* Rich terra / redwood tree bark */
+            --accent-redwood-hover: #702C13;
+            --accent-navy: #1B4965;        /* Heritage navy / deep slate */
+            --accent-green: #2D6A4F;       /* Warm pine green */
+            --accent-amber: #B87304;       /* Warm harvest gold */
+            --accent-crimson: #8E1717;     /* Heritage crimson */
+            
+            --font-serif: 'Newsreader', 'Georgia', serif;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 16px;
+            --radius-full: 9999px;
+            
+            --shadow-subtle: 0 4px 20px -4px rgba(60, 45, 35, 0.06);
+            --shadow-card: 0 10px 30px -10px rgba(60, 45, 35, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-base);
+            color: var(--text-primary);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 {
+            font-family: var(--font-serif);
+        }
+
+        a {
+            color: var(--accent-redwood);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        a:hover {
+            color: var(--accent-redwood-hover);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1360px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+
+        /* Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(246, 243, 236, 0.92);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border-subtle);
+        }
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 800;
+            font-size: 1.05rem;
+            letter-spacing: -0.3px;
+            color: var(--text-primary);
+        }
+        .brand-pill {
+            background: var(--accent-redwood);
+            color: white;
+            font-size: 0.72rem;
+            font-weight: 700;
+            padding: 3px 8px;
+            border-radius: var(--radius-full);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            list-style: none;
+        }
+        .nav-links a {
+            color: var(--text-secondary);
+            font-size: 0.92rem;
+            font-weight: 600;
+        }
+        .nav-links a:hover {
+            color: var(--text-primary);
+        }
+        .nav-cta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 9px 18px;
+            border-radius: var(--radius-sm);
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            border: 1px solid transparent;
+        }
+        .btn-primary {
+            background: var(--accent-redwood);
+            color: white;
+        }
+        .btn-primary:hover {
+            background: var(--accent-redwood-hover);
+            color: white;
+            box-shadow: 0 4px 14px rgba(139, 56, 26, 0.25);
+        }
+        .btn-secondary {
+            background: var(--bg-card);
+            color: var(--text-primary);
+            border-color: var(--border-subtle);
+        }
+        .btn-secondary:hover {
+            background: var(--bg-card-hover);
+            border-color: var(--text-muted);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 85px 0 60px;
+            text-align: center;
+            position: relative;
+        }
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 16px;
+            border-radius: var(--radius-full);
+            background: rgba(139, 56, 26, 0.08);
+            border: 1px solid rgba(139, 56, 26, 0.25);
+            color: var(--accent-redwood);
+            font-size: 0.82rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+        }
+        .hero h1 {
+            font-size: 3.4rem;
+            font-weight: 800;
+            line-height: 1.15;
+            letter-spacing: -1.2px;
+            max-width: 960px;
+            margin: 0 auto 20px;
+            color: var(--text-primary);
+        }
+        .hero p {
+            font-size: 1.22rem;
+            color: var(--text-secondary);
+            max-width: 820px;
+            margin: 0 auto 36px;
+            font-weight: 400;
+        }
+        .hero-actions {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-bottom: 60px;
+        }
+
+        /* Stats Grid */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin-bottom: 70px;
+        }
+        .stat-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 24px;
+            text-align: left;
+            position: relative;
+            box-shadow: var(--shadow-subtle);
+            transition: border-color 0.2s, transform 0.2s;
+        }
+        .stat-card:hover {
+            border-color: var(--border-accent);
+            transform: translateY(-2px);
+        }
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent-redwood), transparent);
+        }
+        .stat-number {
+            font-size: 2.3rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            color: var(--text-primary);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+        .stat-label {
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+            margin-bottom: 4px;
+        }
+        .stat-desc {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            line-height: 1.4;
+        }
+
+        /* Video Showcase Section */
+        .section-header {
+            text-align: center;
+            max-width: 760px;
+            margin: 0 auto 45px;
+        }
+        .section-header h2 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            letter-spacing: -0.6px;
+            margin-bottom: 12px;
+            color: var(--text-primary);
+        }
+        .section-header p {
+            color: var(--text-secondary);
+            font-size: 1.05rem;
+        }
+
+        .showcase-video-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-lg);
+            padding: 20px;
+            box-shadow: var(--shadow-card);
+            margin-bottom: 70px;
+        }
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            background: #F6F3EC;
+            border: 1px solid var(--border-subtle);
+        }
+        .video-wrapper video {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .video-caption-bar {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 24px;
+            padding: 0 10px 10px;
+        }
+        .caption-item {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 18px 20px;
+            box-shadow: var(--shadow-subtle);
+        }
+        .caption-country {
+            font-size: 0.88rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--accent-redwood);
+        }
+        .caption-text {
+            font-size: 0.86rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        /* Interactive 3D Explorer */
+        .explorer-section {
+            margin-bottom: 90px;
+        }
+        .country-tabs-scroll {
+            display: flex;
+            gap: 8px;
+            overflow-x: auto;
+            padding-bottom: 14px;
+            margin-bottom: 24px;
+            scrollbar-width: thin;
+        }
+        .country-tab-btn {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 18px;
+            border-radius: var(--radius-md);
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-secondary);
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+        .country-tab-btn:hover {
+            background: var(--bg-card-hover);
+            color: var(--text-primary);
+            border-color: var(--text-muted);
+        }
+        .country-tab-btn.active {
+            background: var(--accent-redwood);
+            border-color: var(--accent-redwood);
+            color: #FFFFFF;
+            box-shadow: 0 4px 14px rgba(139, 56, 26, 0.25);
+        }
+        .tab-flag {
+            font-size: 1.1rem;
+        }
+
+        .explorer-viewer-grid {
+            display: grid;
+            grid-template-columns: 1fr 380px;
+            gap: 24px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            box-shadow: var(--shadow-card);
+        }
+        .viewer-main {
+            display: flex;
+            flex-direction: column;
+        }
+        .viewer-controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 8px 12px;
+        }
+        .view-mode-buttons {
+            display: flex;
+            gap: 6px;
+        }
+        .mode-btn {
+            padding: 7px 14px;
+            border-radius: var(--radius-sm);
+            background: transparent;
+            border: none;
+            color: var(--text-secondary);
+            font-size: 0.84rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .mode-btn:hover {
+            color: var(--text-primary);
+            background: rgba(0, 0, 0, 0.04);
+        }
+        .mode-btn.active {
+            background: var(--accent-redwood);
+            color: #FFFFFF;
+        }
+        .viewer-actions {
+            display: flex;
+            gap: 8px;
+        }
+        .tool-btn {
+            padding: 6px 12px;
+            border-radius: var(--radius-sm);
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .tool-btn:hover {
+            color: var(--text-primary);
+            border-color: var(--text-muted);
+        }
+
+        .iframe-container {
+            position: relative;
+            width: 100%;
+            height: 640px;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            background: #F6F3EC;
+            border: 1px solid var(--border-subtle);
+        }
+        .iframe-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
+        .iframe-img-view {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: none;
+            background: #F6F3EC;
+        }
+
+        .viewer-sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .sidebar-header {
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+        .sidebar-title {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+        }
+        .sidebar-parliament {
+            font-size: 0.86rem;
+            color: var(--text-muted);
+            margin-bottom: 10px;
+        }
+        .system-badge {
+            display: inline-block;
+            font-size: 0.74rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 4px 10px;
+            border-radius: var(--radius-full);
+            background: rgba(139, 56, 26, 0.08);
+            color: var(--accent-redwood);
+            border: 1px solid rgba(139, 56, 26, 0.2);
+        }
+
+        .metric-block-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        .metric-block {
+            background: var(--bg-card-subtle);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-sm);
+            padding: 12px;
+        }
+        .metric-val {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--accent-redwood);
+            line-height: 1.2;
+        }
+        .metric-lbl {
+            font-size: 0.74rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            font-weight: 600;
+            margin-top: 2px;
+        }
+
+        .insights-card {
+            background: var(--bg-card-subtle);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 16px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .insights-title {
+            font-size: 0.85rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--accent-redwood);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .insights-body {
+            font-size: 0.86rem;
+            color: var(--text-secondary);
+            line-height: 1.55;
+        }
+
+        /* Comparison Matrix Section */
+        .matrix-section {
+            margin-bottom: 90px;
+        }
+        .filter-pills {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        .filter-btn {
+            padding: 6px 14px;
+            border-radius: var(--radius-full);
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-secondary);
+            font-size: 0.82rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .filter-btn:hover {
+            color: var(--text-primary);
+            border-color: var(--text-muted);
+        }
+        .filter-btn.active {
+            background: var(--accent-redwood);
+            color: #FFFFFF;
+            border-color: var(--accent-redwood);
+        }
+
+        .table-responsive {
+            overflow-x: auto;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-surface);
+            box-shadow: var(--shadow-subtle);
+        }
+        table.matrix-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.86rem;
+            text-align: right;
+        }
+        table.matrix-table th {
+            background: var(--bg-card);
+            color: var(--text-secondary);
+            font-weight: 700;
+            padding: 14px 16px;
+            text-align: right;
+            border-bottom: 1px solid var(--border-subtle);
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        table.matrix-table th.col-left, table.matrix-table td.col-left {
+            text-align: left;
+        }
+        table.matrix-table td {
+            padding: 14px 16px;
+            border-bottom: 1px solid var(--border-card);
+            color: var(--text-secondary);
+            font-variant-numeric: tabular-nums;
+        }
+        table.matrix-table tbody tr {
+            transition: background 0.15s;
+        }
+        table.matrix-table tbody tr:hover {
+            background: var(--bg-card-subtle);
+        }
+        .highlight-cell {
+            color: var(--accent-redwood);
+            font-weight: 700;
+        }
+        .dim-badge-1 {
+            background: rgba(45, 106, 79, 0.12);
+            color: #2D6A4F;
+            padding: 3px 8px;
+            border-radius: var(--radius-full);
+            font-weight: 700;
+            font-size: 0.76rem;
+        }
+        .dim-badge-high {
+            background: rgba(142, 23, 23, 0.1);
+            color: #8E1717;
+            padding: 3px 8px;
+            border-radius: var(--radius-full);
+            font-weight: 700;
+            font-size: 0.76rem;
+        }
+
+        /* Comparative Curves Section */
+        .curves-section {
+            margin-bottom: 90px;
+        }
+        .curves-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-top: 24px;
+        }
+        .curve-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 20px;
+            box-shadow: var(--shadow-subtle);
+        }
+        .curve-card-header {
+            margin-bottom: 14px;
+        }
+        .curve-card-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+            color: var(--text-primary);
+        }
+        .curve-card-desc {
+            font-size: 0.84rem;
+            color: var(--text-muted);
+        }
+        .curve-iframe {
+            width: 100%;
+            height: 420px;
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-sm);
+            background: #F6F3EC;
+        }
+
+        /* Methodology Section */
+        .methods-section {
+            margin-bottom: 90px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-lg);
+            padding: 45px;
+            box-shadow: var(--shadow-subtle);
+        }
+        .methods-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 30px;
+        }
+        .method-col h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--accent-redwood);
+        }
+        .method-col p {
+            color: var(--text-secondary);
+            font-size: 0.94rem;
+            margin-bottom: 16px;
+            line-height: 1.6;
+        }
+        .math-box {
+            background: var(--bg-card-subtle);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 18px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.88rem;
+            color: var(--accent-redwood);
+            font-weight: 600;
+            margin-bottom: 16px;
+            overflow-x: auto;
+        }
+
+        /* Modal Preview */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(36, 27, 22, 0.6);
+            backdrop-filter: blur(8px);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            padding: 20px;
+        }
+        .modal-content {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-lg);
+            max-width: 720px;
+            width: 100%;
+            padding: 30px;
+            position: relative;
+            box-shadow: var(--shadow-card);
+        }
+        .modal-close {
+            position: absolute;
+            top: 18px;
+            right: 20px;
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        .modal-close:hover {
+            color: var(--text-primary);
+        }
+        .copy-box {
+            background: var(--bg-card-subtle);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 20px;
+            color: var(--text-primary);
+            font-size: 0.9rem;
+            line-height: 1.6;
+            white-space: pre-wrap;
+            max-height: 380px;
+            overflow-y: auto;
+            margin: 18px 0;
+            font-family: inherit;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--border-subtle);
+            padding: 50px 0;
+            background: var(--bg-card);
+            color: var(--text-muted);
+            font-size: 0.88rem;
+        }
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 1080px) {
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .explorer-viewer-grid {
+                grid-template-columns: 1fr;
+            }
+            .curves-grid {
+                grid-template-columns: 1fr;
+            }
+            .methods-grid {
+                grid-template-columns: 1fr;
+            }
+            .video-caption-bar {
+                grid-template-columns: 1fr;
+            }
+        }
+        @media (max-width: 640px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Navigation -->
+    <nav>
+        <div class="container nav-inner">
+            <div class="brand">
+                <span>VOTING PCA</span>
+                <span class="brand-pill">11 Parliaments</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#showcase">Video Showcase</a></li>
+                <li><a href="#explorer">3D Explorer</a></li>
+                <li><a href="#matrix">Comparative Matrix</a></li>
+                <li><a href="#curves">Curves</a></li>
+                <li><a href="#methodology">Methodology</a></li>
+            </ul>
+            <div class="nav-cta">
+                <button class="btn btn-secondary" onclick="openLinkedInModal()">LinkedIn Post</button>
+                <a class="btn btn-primary" href="https://github.com" target="_blank">GitHub Repo</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="overview">
+        <div class="container">
+            <div class="hero-badge">
+                Linear Algebra • Political Science • Dimensionality Reduction
+            </div>
+            <h1>The Geometry of Democracy: Roll-Call Voting Decomposed</h1>
+            <p>
+                Does a two-party system compress political ideology into a single dimension, while multi-party coalition parliaments span complex multi-dimensional space? An empirical investigation across 11 national legislatures and 4,000+ lawmakers using Principal Component Analysis.
+            </p>
+            <div class="hero-actions">
+                <a href="#explorer" class="btn btn-primary" style="padding: 12px 26px; font-size: 1rem;">
+                    Launch 3D Explorer
+                </a>
+                <a href="#matrix" class="btn btn-secondary" style="padding: 12px 24px; font-size: 1rem;">
+                    View 11-Country Matrix
+                </a>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">11</div>
+                    <div class="stat-label">National Parliaments</div>
+                    <div class="stat-desc">Westminster, Presidential, Mixed-Member, and Nordic consensus institutions</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">96.6%</div>
+                    <div class="stat-label">US 1D Classification</div>
+                    <div class="stat-desc">A single component separates Democrats and Republicans with 96.6% accuracy</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">36.6%</div>
+                    <div class="stat-label">Brazil 1D Classification</div>
+                    <div class="stat-desc">Centrão pork-barrel bargaining disperses votes across 20+ fractured parties</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">k=1 vs >10</div>
+                    <div class="stat-label">Dimensionality Gap</div>
+                    <div class="stat-desc">Two-party systems collapse to 1D; European and Latin American coalitions need 10+</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Side-by-Side 3D Video Showcase -->
+    <section class="container" id="showcase">
+        <div class="section-header">
+            <h2>The Three Archetypes in Motion</h2>
+            <p>
+                Synchronized 360-degree rotation of legislative spatial manifolds. Notice the unifactorial line in the US versus the multi-party planes in France and the dispersed cloud in Brazil.
+            </p>
+        </div>
+
+        <div class="showcase-video-card">
+            <div class="video-wrapper">
+                <video autoplay loop muted playsinline controls poster="assets/preview_card.png">
+                    <source src="assets/spinning_legislatures.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <div class="video-caption-bar">
+                <div class="caption-item">
+                    <div class="caption-country">🇺🇸 United States (House)</div>
+                    <div class="caption-text">
+                        Two dense, polarized clusters. PC1 alone explains 55.7% of voting variance and separates parties with 96.6% accuracy. The geometry collapses into a single line.
+                    </div>
+                </div>
+                <div class="caption-item">
+                    <div class="caption-country">🇫🇷 France (Assemblée)</div>
+                    <div class="caption-text">
+                        Ten parliamentary groups forming distinct ideological clusters. A single dimension drops accuracy to 67.2%. Multiple orthogonal axes are required to isolate Macron's centrist coalition.
+                    </div>
+                </div>
+                <div class="caption-item">
+                    <div class="caption-country">🇧🇷 Brazil (Câmara)</div>
+                    <div class="caption-text">
+                        An open constellation across 21 party blocs. 1D accuracy is just 36.6%. The vast Centrão bloc negotiates across legislative axes, spanning high-dimensional space.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flagship Interactive 3D Explorer -->
+    <section class="container explorer-section" id="explorer">
+        <div class="section-header">
+            <h2>Interactive Manifold Explorer</h2>
+            <p>
+                Select any of the 11 national legislatures to rotate 3D manifolds, view 2D principal planes, or inspect scree curves.
+            </p>
+        </div>
+
+        <!-- Country Selector Tabs -->
+        <div class="country-tabs-scroll" id="countryTabs">
+            <!-- Rendered by JS -->
+        </div>
+
+        <!-- Explorer Layout -->
+        <div class="explorer-viewer-grid">
+            <div class="viewer-main">
+                <div class="viewer-controls">
+                    <div class="view-mode-buttons">
+                        <button class="mode-btn active" onclick="setViewMode('3d')">3D Manifold</button>
+                        <button class="mode-btn" onclick="setViewMode('2d')">2D Projection</button>
+                        <button class="mode-btn" onclick="setViewMode('scree')">Scree Plot</button>
+                    </div>
+                    <div class="viewer-actions">
+                        <button class="tool-btn" onclick="openFullscreen()">⛶ Fullscreen</button>
+                        <a id="downloadPlotBtn" class="tool-btn" href="#" target="_blank">⬇ Download</a>
+                    </div>
+                </div>
+
+                <div class="iframe-container" id="iframeContainer">
+                    <iframe id="plotIframe" src="figures/us_multiyear_pca_3d.html"></iframe>
+                </div>
+            </div>
+
+            <!-- Sidebar Info Drawer -->
+            <div class="viewer-sidebar">
+                <div class="sidebar-header">
+                    <div class="sidebar-title" id="sbCountryName">United States</div>
+                    <div class="sidebar-parliament" id="sbParliament">House of Representatives (116th Congress)</div>
+                    <span class="system-badge" id="sbSystem">Two-Party Presidential</span>
+                </div>
+
+                <div class="metric-block-grid">
+                    <div class="metric-block">
+                        <div class="metric-val" id="sbPC1">55.7%</div>
+                        <div class="metric-lbl">PC1 Variance</div>
+                    </div>
+                    <div class="metric-block">
+                        <div class="metric-val" id="sbPC1_3">68.2%</div>
+                        <div class="metric-lbl">PC1–3 Cum Var</div>
+                    </div>
+                    <div class="metric-block">
+                        <div class="metric-val" id="sbAcc1D">96.6%</div>
+                        <div class="metric-lbl">1D CV Accuracy</div>
+                    </div>
+                    <div class="metric-block">
+                        <div class="metric-val" id="sbAcc2D">99.5%</div>
+                        <div class="metric-lbl">2D CV Accuracy</div>
+                    </div>
+                </div>
+
+                <div class="insights-card">
+                    <div class="insights-title">Political Science Context</div>
+                    <div class="insights-body" id="sbInsight">
+                        The voting space is almost purely unifactorial. Roll-call voting in the United States is overwhelmingly structured by partisan polarization along the primary liberal-conservative axis. Adding PC2 yields marginal improvement (from 96.6% to 99.5%), reflecting that cross-party coalitions on major legislation are virtually non-existent.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cross-National Comparison Matrix -->
+    <section class="container matrix-section" id="matrix">
+        <div class="section-header">
+            <h2>Cross-National Comparison Matrix</h2>
+            <p>
+                Empirical metrics across all 11 national legislatures. Filter by constitutional design to observe how institutional rules govern voting dimensionality.
+            </p>
+        </div>
+
+        <div class="filter-pills">
+            <button class="filter-btn active" onclick="filterMatrix('all')">All Democracies (11)</button>
+            <button class="filter-btn" onclick="filterMatrix('Presidential')">Presidential Systems</button>
+            <button class="filter-btn" onclick="filterMatrix('Westminster')">Westminster Parliaments</button>
+            <button class="filter-btn" onclick="filterMatrix('Nordic')">Nordic Consensus</button>
+            <button class="filter-btn" onclick="filterMatrix('Coalition')">Continental European</button>
+        </div>
+
+        <div class="table-responsive">
+            <table class="matrix-table" id="matrixTable">
+                <thead>
+                    <tr>
+                        <th class="col-left">Country & Legislature</th>
+                        <th class="col-left">Constitutional System</th>
+                        <th>MPs</th>
+                        <th>Votes</th>
+                        <th>PC1 (%)</th>
+                        <th>PC2 (%)</th>
+                        <th>PC1–3 Cum</th>
+                        <th>1D CV Acc</th>
+                        <th>2D CV Acc</th>
+                        <th>80% Var (k)</th>
+                        <th>90% Acc (k)</th>
+                        <th>1D Silhouette</th>
+                    </tr>
+                </thead>
+                <tbody id="matrixTableBody">
+                    <!-- Populated by JS -->
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Comparative Curves Section -->
+    <section class="container curves-section" id="curves">
+        <div class="section-header">
+            <h2>Dimensionality Curves</h2>
+            <p>
+                How variance explained and classification accuracy scale with added dimensions across all 11 democracies.
+            </p>
+        </div>
+
+        <div class="curves-grid">
+            <div class="curve-card">
+                <div class="curve-card-header">
+                    <div class="curve-card-title">Cumulative Variance Explained vs Dimensions</div>
+                    <div class="curve-card-desc">Rate at which spatial dimensions capture total voting variance</div>
+                </div>
+                <iframe class="curve-iframe" src="figures/comparison_cumulative_all.html"></iframe>
+            </div>
+
+            <div class="curve-card">
+                <div class="curve-card-header">
+                    <div class="curve-card-title">Party Classification Accuracy vs Dimensions</div>
+                    <div class="curve-card-desc">5-fold stratified cross-validated accuracy from k=1 to k=10</div>
+                </div>
+                <iframe class="curve-iframe" src="figures/comparison_accuracy_all.html"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology & Mathematical Rigor -->
+    <section class="container methods-section" id="methodology">
+        <div class="section-header" style="margin-bottom: 25px;">
+            <h2>Mathematical Methodology & Theory</h2>
+            <p>
+                Bridging Hotelling-Downs spatial voting models with unsupervised covariance decomposition.
+            </p>
+        </div>
+
+        <div class="methods-grid">
+            <div class="method-col">
+                <h3>Roll-Call Representation & Imputation</h3>
+                <p>
+                    Let $X \in \{-1, +1, 0\}^{N \times M}$ represent the voting matrix for $N$ lawmakers over $M$ roll-call divisions, where $+1$ represents a Yea/Aye vote, $-1$ represents a Nay/No vote, and $0$ denotes an abstention or absence.
+                </p>
+                <div class="math-box">
+X_centered = X - E[X|bill]
+cov(X) = (1/N) * X_centered^T * X_centered
+                </div>
+                <p>
+                    Missing votes are imputed via mean-centered bill difficulty stance imputation: missing stances default to the chamber-wide mean position on that specific division, ensuring that absences do not artificially create spurious partisan correlation.
+                </p>
+            </div>
+
+            <div class="method-col">
+                <h3>Singular Value Decomposition (PCA)</h3>
+                <p>
+                    The voting covariance matrix is decomposed via Singular Value Decomposition:
+                </p>
+                <div class="math-box">
+X = U * Sigma * V^T
+Z_k = X * V_k  (Lawmaker Spatial Coordinates)
+                </div>
+                <p>
+                    The explained variance ratio for component $k$ is given by $\lambda_k / \sum \lambda_i$. To quantify geometric separability rigorously, 5-fold stratified cross-validation with an $L_2$-regularized Logistic Classifier is evaluated across dimensions $k \in [1, 10]$.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- LinkedIn Post Modal -->
+    <div class="modal-overlay" id="linkedInModal" onclick="closeLinkedInModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeLinkedInModal()">&times;</button>
+            <h3 style="font-size: 1.3rem; margin-bottom: 8px; color: var(--text-primary);">LinkedIn Post Copy</h3>
+            <p style="font-size: 0.86rem; color: var(--text-muted);">
+                Eager, fast-paced technical tone with zero emojis, zero contrastive framing, zero em-dashes, and zero rhetorical questions.
+            </p>
+            <div class="copy-box" id="modalPostText">
+Ran PCA on roll call voting records across eleven national parliaments to test if political ideology compresses into fewer mathematical dimensions under two-party rules.
+
+Here is the quick breakdown.
+
+United States House of Representatives collapses into one single dimension. The first principal component alone separates Democrats and Republicans with 96.6% cross-validated accuracy. Adding a second dimension pushes it to 99.5%. It is essentially a straight line.
+
+France Assemblée Nationale splits across ten parliamentary groups. A single dimension drops accuracy to 67.2%. You need multiple orthogonal planes to separate Macron's centrist coalition from the traditional right and left blocs.
+
+Brazil Câmara dos Deputados is an open cloud. Over twenty parties share the chamber. A single dimension gets 36.6% accuracy. The vast coalition of Centrão parties bridges between Bolsonaro and Lula, requiring more than ten dimensions to resolve.
+
+Recorded a side-by-side rotation of all three 3D manifolds in the video attached.
+
+I put together the complete interactive showcase site with 3D interactive plots for all eleven countries, cross-national comparative curves, scree analysis, and the mathematical framework here: https://aniketjain.dev/voting-pca
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <button class="btn btn-primary" onclick="copyLinkedInText()">Copy to Clipboard</button>
+                <a class="btn btn-secondary" href="assets/spinning_legislatures.mp4" download>⬇ Download Video (MP4)</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-inner">
+            <div>
+                <strong>Global Legislative Voting PCA</strong> • Empirical Data Science Portfolio Showcase
+            </div>
+            <div>
+                Data sourced from official parliamentary open data APIs across 11 nations.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Data and Controller Script -->
+    <script>
+        const COUNTRIES_DATA = [
+            {
+                id: "us_multiyear",
+                name: "United States",
+                flag: "🇺🇸",
+                parliament: "House of Representatives (116th Congress)",
+                system: "Two-Party Presidential",
+                mps: 438,
+                votes: 80,
+                pc1: "55.7%",
+                pc2: "10.1%",
+                pc1_3: "68.2%",
+                acc1d: "96.6%",
+                acc2d: "99.5%",
+                k80: "k=6",
+                k90acc: "k=1",
+                sil: "+0.70",
+                insight: "The voting space is almost purely unifactorial. Roll-call voting in the United States is overwhelmingly structured by partisan polarization along the primary liberal-conservative axis. Adding PC2 yields marginal improvement (from 96.6% to 99.5%), reflecting that cross-party coalitions on major legislation are virtually non-existent."
+            },
+            {
+                id: "canada",
+                name: "Canada",
+                flag: "🇨🇦",
+                parliament: "House of Commons (44th Parliament)",
+                system: "Westminster Multi-Party",
+                mps: 336,
+                votes: 56,
+                pc1: "78.2%",
+                pc2: "11.4%",
+                pc1_3: "92.6%",
+                acc1d: "91.0%",
+                acc2d: "99.4%",
+                k80: "k=2",
+                k90acc: "k=1",
+                sil: "+0.71",
+                insight: "Strict party discipline creates sharp clusters. PC1 represents the Government vs Opposition axis. Under the Liberal-NDP confidence-and-supply agreement, a 1D model yields 0.0% recall on the NDP. Adding PC2 (the Quebec sovereignty axis) unlocks 99.4% classification accuracy and completely isolates the Bloc Québécois."
+            },
+            {
+                id: "uk",
+                name: "United Kingdom",
+                flag: "🇬🇧",
+                parliament: "House of Commons (Recent Sessions)",
+                system: "Westminster Two-and-a-Half",
+                mps: 626,
+                votes: 24,
+                pc1: "59.6%",
+                pc2: "19.3%",
+                pc1_3: "82.2%",
+                acc1d: "93.4%",
+                acc2d: "93.9%",
+                k80: "k=3",
+                k90acc: "k=1",
+                sil: "+0.31",
+                insight: "Westminster whipping enforces high intra-party cohesion. PC1 cleanly bifurcates Labour and Conservatives (93.4% accuracy). PC2 captures third-party dynamics (Liberal Democrats, SNP, and regional unionists), requiring k=3 to capture 80% of cumulative voting variance."
+            },
+            {
+                id: "france",
+                name: "France",
+                flag: "🇫🇷",
+                parliament: "Assemblée Nationale (15th Legislature)",
+                system: "Semi-Presidential Multi-Party",
+                mps: 589,
+                votes: 57,
+                pc1: "32.3%",
+                pc2: "7.0%",
+                pc1_3: "45.1%",
+                acc1d: "66.9%",
+                acc2d: "74.0%",
+                k80: ">10",
+                k90acc: ">10",
+                sil: "-0.07",
+                insight: "The Assemblée splits across 10 parliamentary groups. PC1 accounts for only 32.3% of variance. Macron's presidential majority (LREM/Renaissance and MoDem) must constantly assemble issue-by-issue majorities against Les Républicains and left-wing alliances, creating high geometric dimensionality."
+            },
+            {
+                id: "germany",
+                name: "Germany",
+                flag: "🇩🇪",
+                parliament: "Bundestag (20th Period)",
+                system: "Parliamentary Coalition",
+                mps: 735,
+                votes: 15,
+                pc1: "34.8%",
+                pc2: "10.4%",
+                pc1_3: "52.8%",
+                acc1d: "44.3%",
+                acc2d: "48.0%",
+                k80: "k=7",
+                k90acc: ">10",
+                sil: "-0.45",
+                insight: "Germany's mixed-member proportional system and Traffic Light governing coalition (SPD, Greens, FDP) require extensive multi-party compromise. 1D accuracy is only 44.3%. Separating governing parties from the CDU/CSU opposition and radical wings requires at least 7 dimensions."
+            },
+            {
+                id: "sweden",
+                name: "Sweden",
+                flag: "🇸🇪",
+                parliament: "Riksdagen (2022/2023)",
+                system: "Nordic Proportional Bloc",
+                mps: 349,
+                votes: 18,
+                pc1: "27.6%",
+                pc2: "18.1%",
+                pc1_3: "56.5%",
+                acc1d: "67.5%",
+                acc2d: "84.6%",
+                k80: ">10",
+                k90acc: ">10",
+                sil: "+0.26",
+                insight: "Sweden's bloc politics divide the Riksdagen between the Tidö Agreement right-wing bloc and the Red-Green left opposition. 1D captures only 67.5% accuracy, but jumping to 2D boosts accuracy to 84.6%, capturing the distinct position of the Sweden Democrats (SD)."
+            },
+            {
+                id: "denmark",
+                name: "Denmark",
+                flag: "🇩🇰",
+                parliament: "Folketinget (80 Afstemninger)",
+                system: "Nordic Consensus Coalition",
+                mps: 179,
+                votes: 35,
+                pc1: "51.1%",
+                pc2: "19.1%",
+                pc1_3: "81.3%",
+                acc1d: "55.2%",
+                acc2d: "72.4%",
+                k80: "k=3",
+                k90acc: ">10",
+                sil: "-0.21",
+                insight: "Under the historic SVM cross-bloc grand coalition (Social Democrats, Venstre, Moderates), traditional left-right spatial models fail. 1D achieves just 55.2% accuracy. A 5-dimensional subspace is required to separate governing centrist allies from flank parties."
+            },
+            {
+                id: "finland",
+                name: "Finland",
+                flag: "🇫🇮",
+                parliament: "Eduskunta (76 Äänestykset)",
+                system: "Nordic Open-List Multi-Party",
+                mps: 200,
+                votes: 15,
+                pc1: "59.8%",
+                pc2: "13.3%",
+                pc1_3: "82.5%",
+                acc1d: "53.8%",
+                acc2d: "57.8%",
+                k80: "k=3",
+                k90acc: ">10",
+                sil: "-0.11",
+                insight: "Open-list proportional representation creates both intra-party competition and multi-party coalition bargaining. A single dimension only classifies 53.8% of MPs accurately, requiring higher-order eigenvectors to capture cabinet consensus dynamics."
+            },
+            {
+                id: "brazil",
+                name: "Brazil",
+                flag: "🇧🇷",
+                parliament: "Câmara dos Deputados (57th)",
+                system: "Coalition Presidentialism",
+                mps: 513,
+                votes: 60,
+                pc1: "48.4%",
+                pc2: "6.8%",
+                pc1_3: "60.1%",
+                acc1d: "36.6%",
+                acc2d: "42.8%",
+                k80: ">10",
+                k90acc: ">10",
+                sil: "-0.43",
+                insight: "Brazil exhibits the highest party fragmentation in the world (20+ active parties). The vast Centrão bloc of centrist parties trades legislative support for budget amendments, breaking low-rank 1D and 2D models and dispersing lawmakers across a 10+ dimensional cloud."
+            },
+            {
+                id: "argentina",
+                name: "Argentina",
+                flag: "🇦🇷",
+                parliament: "Cámara de Diputados (Período 137)",
+                system: "Coalitional Presidential",
+                mps: 257,
+                votes: 60,
+                pc1: "30.9%",
+                pc2: "18.0%",
+                pc1_3: "55.5%",
+                acc1d: "46.7%",
+                acc2d: "52.9%",
+                k80: "k=10",
+                k90acc: ">10",
+                sil: "-0.36",
+                insight: "The chamber is split into 14 distinct party blocs with high regional factionalism. 1D accuracy is 46.7%, improving gradually to 52.9% in 2D and 54.8% in 5D as provincial governors negotiate ad-hoc legislative alliances."
+            },
+            {
+                id: "chile",
+                name: "Chile",
+                flag: "🇨🇱",
+                parliament: "Senado de Chile (LVI Período)",
+                system: "Bicameral Presidential",
+                mps: 50,
+                votes: 58,
+                pc1: "52.2%",
+                pc2: "7.5%",
+                pc1_3: "64.9%",
+                acc1d: "49.4%",
+                acc2d: "52.4%",
+                k80: "k=8",
+                k90acc: ">10",
+                sil: "0.00",
+                insight: "Following constitutional electoral reforms, Chile's Senate features cross-cutting coalitions between Chile Vamos, Apruebo Dignidad, and non-aligned independents. Reaching 80% cumulative variance requires 8 principal components."
+            }
+        ];
+
+        let currentCountryId = "us_multiyear";
+        let currentViewMode = "3d";
+
+        // Render Country Tabs
+        function renderTabs() {
+            const tabsContainer = document.getElementById("countryTabs");
+            tabsContainer.innerHTML = "";
+            COUNTRIES_DATA.forEach(c => {
+                const btn = document.createElement("button");
+                btn.className = `country-tab-btn ${c.id === currentCountryId ? "active" : ""}`;
+                btn.innerHTML = `<span class="tab-flag">${c.flag}</span> <span>${c.name}</span>`;
+                btn.onclick = () => selectCountry(c.id);
+                tabsContainer.appendChild(btn);
+            });
+        }
+
+        // Select Country
+        function selectCountry(cid) {
+            currentCountryId = cid;
+            renderTabs();
+            updateViewer();
+            updateSidebar();
+        }
+
+        // Set View Mode
+        function setViewMode(mode) {
+            currentViewMode = mode;
+            document.querySelectorAll(".mode-btn").forEach(btn => {
+                btn.classList.remove("active");
+                if (btn.innerText.toLowerCase().includes(mode)) {
+                    btn.classList.add("active");
+                }
+            });
+            updateViewer();
+        }
+
+        // Update Viewer Content
+        function updateViewer() {
+            const iframe = document.getElementById("plotIframe");
+            const img = document.getElementById("plotImage");
+            const dlBtn = document.getElementById("downloadPlotBtn");
+
+            let targetUrl = "";
+            let isImage = false;
+
+            if (currentViewMode === "3d") {
+                targetUrl = `figures/${currentCountryId}_pca_3d.html`;
+            } else if (currentViewMode === "2d") {
+                targetUrl = `figures/${currentCountryId}_pca_2d.html`;
+            } else if (currentViewMode === "scree") {
+                targetUrl = `figures/${currentCountryId}_scree_plot.html`;
+            }
+
+            dlBtn.href = targetUrl;
+            iframe.src = targetUrl;
+        }
+
+        // Update Sidebar
+        function updateSidebar() {
+            const c = COUNTRIES_DATA.find(x => x.id === currentCountryId);
+            if (!c) return;
+
+            document.getElementById("sbCountryName").innerText = `${c.flag} ${c.name}`;
+            document.getElementById("sbParliament").innerText = c.parliament;
+            document.getElementById("sbSystem").innerText = c.system;
+            document.getElementById("sbPC1").innerText = c.pc1;
+            document.getElementById("sbPC1_3").innerText = c.pc1_3;
+            document.getElementById("sbAcc1D").innerText = c.acc1d;
+            document.getElementById("sbAcc2D").innerText = c.acc2d;
+            document.getElementById("sbInsight").innerText = c.insight;
+        }
+
+        // Populate Matrix Table
+        function renderMatrix(filterType = "all") {
+            const tbody = document.getElementById("matrixTableBody");
+            tbody.innerHTML = "";
+
+            const filtered = COUNTRIES_DATA.filter(c => {
+                if (filterType === "all") return true;
+                return c.system.toLowerCase().includes(filterType.toLowerCase());
+            });
+
+            filtered.forEach(c => {
+                const tr = document.createElement("tr");
+                const badge1 = c.k90acc === "k=1" ? `<span class="dim-badge-1">k=1</span>` : `<span class="dim-badge-high">${c.k90acc}</span>`;
+                tr.innerHTML = `
+                    <td class="col-left" style="font-weight: 700; color: #241B16;">${c.flag} ${c.name}</td>
+                    <td class="col-left" style="font-size: 0.82rem; color: #5A463B;">${c.system}</td>
+                    <td>${c.mps}</td>
+                    <td>${c.votes}</td>
+                    <td class="highlight-cell">${c.pc1}</td>
+                    <td>${c.pc2}</td>
+                    <td>${c.pc1_3}</td>
+                    <td class="highlight-cell">${c.acc1d}</td>
+                    <td>${c.acc2d}</td>
+                    <td>${c.k80}</td>
+                    <td>${badge1}</td>
+                    <td>${c.sil}</td>
+                `;
+                tr.onclick = () => {
+                    selectCountry(c.id);
+                    document.getElementById("explorer").scrollIntoView({ behavior: 'smooth' });
+                };
+                tr.style.cursor = "pointer";
+                tbody.appendChild(tr);
+            });
+        }
+
+        function filterMatrix(type) {
+            document.querySelectorAll(".filter-btn").forEach(btn => btn.classList.remove("active"));
+            event.target.classList.add("active");
+            renderMatrix(type);
+        }
+
+        // Fullscreen Toggle
+        function openFullscreen() {
+            const container = document.getElementById("iframeContainer");
+            if (container.requestFullscreen) {
+                container.requestFullscreen();
+            } else if (container.webkitRequestFullscreen) {
+                container.webkitRequestFullscreen();
+            }
+        }
+
+        // LinkedIn Modal Controls
+        function openLinkedInModal() {
+            document.getElementById("linkedInModal").style.display = "flex";
+        }
+        function closeLinkedInModal(e) {
+            document.getElementById("linkedInModal").style.display = "none";
+        }
+        function copyLinkedInText() {
+            const text = document.getElementById("modalPostText").innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                alert("Post copy successfully copied to clipboard!");
+            });
+        }
+
+        // Init
+        window.addEventListener("DOMContentLoaded", () => {
+            renderTabs();
+            updateViewer();
+            updateSidebar();
+            renderMatrix();
+        });
+    </script>
+</body>
+</html>

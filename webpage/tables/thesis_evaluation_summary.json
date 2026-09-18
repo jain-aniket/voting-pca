@@ -1,0 +1,32 @@
+{
+  "thesis": "US needs fewer dimensions to differentiate parties due to 2-party system; multi-party systems need more.",
+  "thesis_confirmed": true,
+  "key_findings": [
+    {
+      "finding": "First Component Dominance",
+      "US": "PC1 accounts for 80.30% of total variance.",
+      "Canada": "PC1 accounts for 73.60% of variance; PC2 accounts for 10.39%.",
+      "UK": "PC1 accounts for only 47.38% of variance.",
+      "interpretation": "US voting is overwhelmingly unifactorial (Democrat vs Republican single polarization axis)."
+    },
+    {
+      "finding": "One-Dimensional Party Differentiation",
+      "US": "Sign of PC1 alone classifies 97.95% of US legislators correctly.",
+      "Canada": "In 1D, NDP cannot be separated from Liberals (NDP recall is 0.0%). 2D is strictly required to resolve NDP (recall jumps to 92.0%).",
+      "interpretation": "Multi-party parliaments have multi-dimensional coalitions and regional blocs that cannot mathematically collapse onto a 1D line."
+    },
+    {
+      "finding": "Cluster Tightness (Silhouette Score at k=1)",
+      "US": "Silhouette = 0.9013 (clean separation into two opposing clusters).",
+      "Canada": "Silhouette = 0.6607 at k=1, rising to 0.8082 at k=4.",
+      "UK": "Silhouette = 0.0892 at k=1.",
+      "interpretation": "Parties in multi-party systems overlap along the primary axis and require additional orthogonal dimensions for clean clustering."
+    },
+    {
+      "finding": "Dimensions to Reach 80% Variance",
+      "US": "1 dimension (80.30%)",
+      "Canada": "2 dimensions (83.99%)",
+      "UK": "6 dimensions (81.75%)"
+    }
+  ]
+}

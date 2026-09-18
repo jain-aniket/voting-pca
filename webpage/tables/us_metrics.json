@@ -1,0 +1,23 @@
+{
+  "country": "United States",
+  "legislature": "House of Representatives",
+  "session": "116th Congress, 1st Session (Sept 2019)",
+  "num_members": 441,
+  "num_roll_calls": 41,
+  "matrix_rank": 41,
+  "pc1_explained_variance": 0.8029994834198503,
+  "pc2_explained_variance": 0.05260075829072927,
+  "total_2d_explained_variance": 0.8556002417105796,
+  "sign_rule_party_accuracy": 0.979498861047836,
+  "party_counts": {
+    "Democrat": 239,
+    "Republican": 199,
+    "Independent": 1
+  },
+  "dimensions_for_90pct_variance": 5,
+  "dimensions_for_95pct_accuracy": 1,
+  "accuracy_k1": 0.9794670846394984,
+  "accuracy_k2": 0.9931295715778475,
+  "silhouette_k1": 0.9013128383665878,
+  "silhouette_k2": 0.8577122257687362
+}

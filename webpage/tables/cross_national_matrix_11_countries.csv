@@ -1,0 +1,12 @@
+country_id,country_name,system_type,num_mps,num_roll_calls,num_parties,pc1_variance_pct,pc2_variance_pct,pc3_variance_pct,pc1_3_cum_variance_pct,k_for_80_var,k_for_90_var,cv_acc_k1,cv_acc_k2,cv_acc_k3,cv_acc_k5,k_for_90_acc,k_for_95_acc,silhouette_k1,silhouette_k2,silhouette_k3
+us_multiyear,United States (Multi-Year 2019-2020),Two-Party Presidential,438,80,2,55.75,10.06,2.38,68.18,,,0.9657,0.9954,0.9954,0.9954,1.0,1.0,0.7046,0.684,0.6614
+canada,Canada,Westminster Multi-Party,336,56,4,78.25,11.41,2.98,92.64,2.0,3.0,0.9098,0.9939,1.0,1.0,1.0,2.0,0.7119,0.8207,0.8735
+uk,United Kingdom,Westminster Two-and-a-Half Party,626,24,9,59.64,19.26,3.3,82.2,3.0,7.0,0.9338,0.9386,0.9386,0.9515,1.0,5.0,0.3053,0.5454,0.4652
+france,France,Semi-Presidential Multi-Party,589,57,10,32.34,6.99,5.76,45.1,,,0.6689,0.7402,0.7623,0.7657,,,-0.0704,0.0489,0.0442
+germany,Germany,Parliamentary Coalition Multi-Party,735,15,8,39.29,25.15,11.43,75.86,4.0,7.0,0.6816,0.7619,0.7959,0.9578,4.0,5.0,0.1071,0.3273,0.3649
+sweden,Sweden,Nordic Proportional Multi-Party (Bloc Politics),363,60,8,27.6,18.14,11.33,57.07,,,0.6713,0.8508,0.8757,0.8812,,,0.2632,0.3836,0.4318
+denmark,Denmark,Nordic Consensus Multi-Party,109,64,9,47.89,21.41,12.47,81.76,3.0,5.0,0.5978,0.7758,0.7667,0.8221,,,-0.0253,0.1834,0.183
+finland,Finland,Nordic Open-List Multi-Party,200,37,7,46.56,17.24,10.04,73.85,5.0,10.0,0.5559,0.6218,0.6419,0.6422,,,-0.1217,0.0023,0.012
+brazil,Brazil,Coalition Presidentialism (Fragmented),538,60,20,48.4,6.84,6.51,61.74,,,0.3687,0.4339,0.4711,0.527,,,-0.4279,-0.3004,-0.1814
+argentina,Argentina,Bipolar Coalitional Presidentialism,259,60,14,30.94,18.02,9.6,58.57,10.0,,0.4748,0.5294,0.5251,0.5545,,,-0.3556,-0.1844,-0.1514
+chile,Chile,Coalitional Bicameral Presidentialism,41,120,5,36.52,6.74,5.56,48.82,,,0.3929,0.4464,0.4714,0.5786,,,-0.1207,-0.0189,0.0001
